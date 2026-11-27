@@ -1,0 +1,17 @@
+step_id,filter_stage,bowler_count,pct_of_official_population,explanation,alignment_with_phase4_csv
+1,Step 1: Total Raw Bowlers in ball_by_ball.csv,647,108.6,All bowlers before deduplication & competition filtering,N/A
+2,Step 2: Canonical Bowlers in Official IPL+T20I Scope,596,100.0,"After removing developmental comps & Super Overs, and merging homonyms",N/A
+3,Step 3: Bowlers with >= 1 Ball and >= 1 Match,596,100.0,Complete bowler population in official scope,N/A
+4,Step 4: Filter Matches >= 5,351,58.9,Match exposure threshold alone,N/A
+5,Step 5: Filter Total Balls >= 60,391,65.6,Total delivery volume threshold alone,N/A
+6,Step 6: Filter Total Balls >= 60 AND Matches >= 5,341,57.2,Combined total volume criteria,N/A
+7,Step 7: Filter High-Pressure Balls (tau >= 0.65) >= 1,498,83.6,Ever faced pressure leverage,N/A
+8,Step 8: Filter High-Pressure Balls (tau >= 0.65) >= 20 & Matches >= 3 (Spec 4),306,51.3,Spec 4 Very Lenient specification,N/A
+9,Step 9: Filter High-Pressure Balls (tau >= 0.65) >= 30 & Matches >= 5 (Spec 1),256,43.0,Spec 1 Lenient specification,N/A
+10,Step 10: Hypothesis A: HP Balls >= 46 & Matches >= 5,211,35.4,Exact filter that produces 211 bowlers!,EXACT_MATCH (211)
+11,Step 11: Hypothesis B: Pressure Cutoff tau >= 0.62 (60 balls & 5 matches),212,35.6,Relaxed pressure cutoff (yields 212 bowlers),N/A
+12,Step 12: Filter High-Pressure Balls (tau >= 0.65) >= 50 & Matches >= 5,199,33.4,50 HP balls threshold,N/A
+13,Step 13: Filter High-Pressure Balls (tau >= 0.65) >= 60 (Any Matches),184,30.9,60 HP balls without match filter (184 players),EXACT_MATCH (184)
+14,Step 14: Spec 2 Primary: HP Balls (tau >= 0.65) >= 60 & Matches >= 5,184,30.9,AUTHORITATIVE SPEC 2 PRIMARY (Phase 4 CSV & Phase 5 Matrix),EXACT_MATCH (184)
+15,Step 15: Filter High-Pressure Balls (tau >= 0.65) >= 100 & Matches >= 8 (Spec 3),120,20.1,Spec 3 Strict specification,N/A
+16,Step 16: Filter High-Pressure Balls (tau >= 0.65) >= 150 & Matches >= 10 (Spec 5),75,12.6,Spec 5 Elite Volume specification,N/A

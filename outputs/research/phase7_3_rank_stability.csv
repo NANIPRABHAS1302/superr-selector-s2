@@ -1,0 +1,21 @@
+role,player_id,player_name,rank_p55_e60,rank_p55_e90,rank_p55_e120,rank_p55_e150,rank_p60_e60,rank_p60_e90,rank_p60_e120,rank_p60_e150,rank_p65_e60,rank_p65_e90,rank_p65_e120,rank_p65_e150
+Batter,6396,Tim David,1,1,1,1,1,1,1.0,1.0,1,1.0,1.0,1.0
+Batter,1699,Suryakumar Yadav,2,2,2,2,2,2,2.0,2.0,2,2.0,2.0,2.0
+Batter,6281,Abhishek Sharma,3,3,3,3,3,3,,,3,,,
+Batter,4260,Heinrich Klaasen,4,4,4,4,4,4,3.0,3.0,4,3.0,3.0,3.0
+Batter,1318,Andre Russell,5,5,5,5,5,5,4.0,4.0,5,4.0,4.0,4.0
+Batter,5039,Rajat Patidar,6,6,6,6,6,6,5.0,,6,,,
+Batter,7897,Namboori Tilak Varma,7,7,7,7,7,7,6.0,5.0,7,5.0,5.0,5.0
+Batter,4708,Rinku Singh,8,8,8,8,8,8,7.0,6.0,8,6.0,6.0,6.0
+Batter,6726,Romario Shepherd,9,9,9,9,9,9,8.0,7.0,9,7.0,7.0,7.0
+Batter,143,Dinesh Karthik,10,10,10,10,10,10,9.0,8.0,10,8.0,8.0,8.0
+Bowler,2933,Jasprit Bumrah,1,1,1,1,1,1,1.0,1.0,1,1.0,1.0,1.0
+Bowler,781,Sunil Narine,2,2,2,2,2,2,2.0,2.0,2,2.0,2.0,2.0
+Bowler,4722,Rashid Khan,3,3,3,3,3,3,3.0,3.0,3,3.0,3.0,3.0
+Bowler,6256,Varun Chakravarthy,4,4,4,4,4,4,4.0,4.0,4,4.0,4.0,4.0
+Bowler,3644,Kuldeep Yadav,5,5,5,5,5,5,5.0,5.0,5,5.0,5.0,5.0
+Bowler,7920,Nathan Ellis,6,6,6,6,6,6,6.0,6.0,6,6.0,6.0,
+Bowler,8661,Matheesha Pathirana,7,7,7,7,7,7,7.0,7.0,7,7.0,7.0,6.0
+Bowler,2490,Mohammad Nawaz,8,8,8,8,8,8,8.0,8.0,8,8.0,8.0,
+Bowler,360,Bhuvneshwar Kumar,9,9,9,9,9,9,9.0,9.0,9,9.0,9.0,7.0
+Bowler,4900,Wanindu Hasaranga,10,10,10,10,10,10,10.0,10.0,10,10.0,10.0,8.0

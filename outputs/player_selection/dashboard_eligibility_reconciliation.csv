@@ -1,0 +1,11 @@
+role,spec_id,specification_name,min_high_pressure_balls,min_matches,authoritative_csv_count,recomputed_metrics_count,discrepancy,coverage_pct,recommendation_status,is_primary,reconciliation_status
+Batting,1,Spec_1_Lenient,30,5,309,309,0,37.5,ALTERNATIVE,False,EXACT_MATCH
+Batting,2,Spec_2_Moderate_Primary,60,5,202,202,0,24.5,RECOMMENDED_PRIMARY,True,EXACT_MATCH
+Batting,3,Spec_3_Strict,100,8,124,124,0,15.0,ALTERNATIVE,False,EXACT_MATCH
+Batting,4,Spec_4_Very_Lenient,20,3,377,377,0,45.8,ALTERNATIVE,False,EXACT_MATCH
+Batting,5,Spec_5_Elite_Volume,150,10,75,75,0,9.1,ALTERNATIVE,False,EXACT_MATCH
+Bowling,1,Spec_1_Lenient,30,5,256,256,0,43.0,ALTERNATIVE,False,EXACT_MATCH
+Bowling,2,Spec_2_Moderate_Primary,60,5,184,184,0,30.9,RECOMMENDED_PRIMARY,True,EXACT_MATCH
+Bowling,3,Spec_3_Strict,100,8,120,120,0,20.1,ALTERNATIVE,False,EXACT_MATCH
+Bowling,4,Spec_4_Very_Lenient,20,3,306,306,0,51.3,ALTERNATIVE,False,EXACT_MATCH
+Bowling,5,Spec_5_Elite_Volume,150,10,75,75,0,12.6,ALTERNATIVE,False,EXACT_MATCH

@@ -1,0 +1,7 @@
+role,qualified_sample_size,ranking_comparison,pearson_r,spearman_rho,mean_absolute_rank_shift,median_rank_shift,max_rank_shift,pct_shift_within_5_places,pct_shift_within_10_places,pct_shift_greater_20_places
+Batting,202,Primary_Posterior_vs_Lower_Bound,0.9424,0.9334,15.72,11.0,82,23.8,46.0,28.7
+Batting,202,Primary_Posterior_vs_Metric_B,0.7643,0.9338,16.86,14.0,67,18.3,36.6,34.2
+Batting,202,Lower_Bound_vs_Metric_B,0.7102,0.8501,23.08,15.0,106,18.8,34.7,39.1
+Bowling,184,Primary_Posterior_vs_Lower_Bound,0.961,0.9558,12.22,10.0,48,32.6,51.1,21.7
+Bowling,184,Primary_Posterior_vs_Metric_B,0.93,0.9728,9.18,7.0,40,42.9,63.6,10.3
+Bowling,184,Lower_Bound_vs_Metric_B,0.8656,0.9137,15.43,10.0,72,38.0,51.6,28.8

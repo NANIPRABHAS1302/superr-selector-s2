@@ -1,0 +1,3 @@
+role,qualified_players,negative_metric_b_players,positive_metric_b_players,zero_or_near_zero_metric_b_players,max_abs_identity_residual,mean_abs_identity_residual,max_relative_error,max_abs_diff_ratio_vs_mean_pressure,identity_verification_status
+Batting,525,277,248,0,2.220446049250313e-16,6.907916698979071e-18,2.218523329031819e-16,0.0,EXACT_IDENTITY_VERIFIED
+Bowling,485,288,197,0,1.1102230246251565e-16,6.057448715018497e-18,2.782842934236999e-16,9.999999999998899e-05,EXACT_IDENTITY_VERIFIED

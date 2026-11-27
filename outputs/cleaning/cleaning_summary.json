@@ -1,0 +1,47 @@
+{
+  "raw_counts": {
+    "deliveries": 200999,
+    "matches": 883,
+    "players_in_mapping": 6413,
+    "unique_players_in_mapping": 1217
+  },
+  "cleaned_counts": {
+    "standard_deliveries": 200961,
+    "super_over_deliveries": 38,
+    "cleaned_matches": 883,
+    "canonical_players": 1212,
+    "merged_players": 5,
+    "preserved_homonyms": 6,
+    "venue_par_eligible_matches": 820,
+    "venue_par_excluded_matches": 63,
+    "unresolved_dls_matches": 4,
+    "missing_super_over_matches": 3
+  },
+  "deliveries_classification": {
+    "legal_deliveries": 192445,
+    "illegal_deliveries": 8554,
+    "wides": 7714,
+    "noballs": 840,
+    "byes": 529,
+    "legbyes": 2748,
+    "penalty": 1
+  },
+  "dismissals_classification": {
+    "total_wickets": 10881,
+    "bowler_credited_wickets": 10272,
+    "non_bowler_wickets": 609,
+    "retired_hurt_events": 12
+  },
+  "checks_summary": {
+    "total_checks": 9,
+    "passed": 9,
+    "failed": 0
+  },
+  "scope_counts": {
+    "official_standard_deliveries": 193988,
+    "official_super_over_deliveries": 26,
+    "developmental_deliveries": 6985,
+    "developmental_standard_deliveries": 6973,
+    "developmental_super_over_deliveries": 12
+  }
+}

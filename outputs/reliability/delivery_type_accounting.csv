@@ -1,0 +1,7 @@
+delivery_type,delivery_count,batter_balls_faced,actual_batter_runs,total_delivery_runs,total_extras_runs,total_wickets,bowler_credited_wickets,run_outs,other_non_bowler_wickets,retired_hurt_non_wicket,expected_batter_runs_sum,actual_bowler_conceded_sum,expected_bowler_conceded_sum,bowler_suppression_sum
+1_Standard_Legal,182525,182525,259841.0,259843.0,2.0,10431,9874,549,8,11,245207.8,259841.0,254347.8,-5493.2
+2_Wide_Delivery,7472,0,0.0,8880.0,8880.0,39,25,14,0,0,10425.2,8880.0,10842.2,1962.2
+3_NoBall_Delivery,824,824,1241.0,2147.0,906.0,7,0,7,0,0,1175.7,2147.0,1223.9,-923.1
+4_Bye_Delivery,505,505,0.0,960.0,960.0,1,0,1,0,0,691.2,0.0,720.3,720.3
+5_LegBye_Delivery,2661,2661,0.0,3500.0,3500.0,0,0,0,0,0,3593.0,0.0,3734.8,3734.8
+6_Penalty_Delivery,1,1,0.0,5.0,5.0,0,0,0,0,0,1.1,0.0,1.1,1.1

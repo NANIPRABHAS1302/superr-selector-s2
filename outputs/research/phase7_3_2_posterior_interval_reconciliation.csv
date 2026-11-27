@@ -1,0 +1,21 @@
+role,primary_rank,player_id,player_name,posterior_mean,posterior_standard_error,posterior_variance,decision_matrix_95_lower,decision_matrix_95_upper,recalculated_95_lower_z196,recalculated_95_upper_z196,ci_width,lower_bound_strictly_positive,uncertainty_formula,interval_reconciliation_status
+Batter,1,6396,Tim David,0.1594,0.0324,0.00105,0.096,0.2228,0.0959,0.2229,0.1268,True,[post_mean +/- 1.96 * post_se],VERIFIED_EXACT
+Batter,2,1699,Suryakumar Yadav,0.121,0.0217,0.000471,0.0784,0.1637,0.0785,0.1635,0.0853,True,[post_mean +/- 1.96 * post_se],VERIFIED_EXACT
+Batter,3,6281,Abhishek Sharma,0.1096,0.0241,0.000581,0.0624,0.1567,0.0624,0.1568,0.0943,True,[post_mean +/- 1.96 * post_se],VERIFIED_EXACT
+Batter,4,4260,Heinrich Klaasen,0.1045,0.0275,0.000756,0.0507,0.1583,0.0506,0.1584,0.1076,True,[post_mean +/- 1.96 * post_se],VERIFIED_EXACT
+Batter,5,1318,Andre Russell,0.0992,0.0405,0.00164,0.0198,0.1786,0.0198,0.1786,0.1588,True,[post_mean +/- 1.96 * post_se],VERIFIED_EXACT
+Batter,6,5039,Rajat Patidar,0.0976,0.031,0.000961,0.0368,0.1584,0.0368,0.1584,0.1216,True,[post_mean +/- 1.96 * post_se],VERIFIED_EXACT
+Batter,7,7897,Namboori Tilak Varma,0.0896,0.0214,0.000458,0.0476,0.1316,0.0477,0.1315,0.084,True,[post_mean +/- 1.96 * post_se],VERIFIED_EXACT
+Batter,8,4708,Rinku Singh,0.0873,0.03,0.0009,0.0286,0.146,0.0285,0.1461,0.1174,True,[post_mean +/- 1.96 * post_se],VERIFIED_EXACT
+Batter,9,6726,Romario Shepherd,0.0862,0.041,0.001681,0.0058,0.1666,0.0058,0.1666,0.1608,True,[post_mean +/- 1.96 * post_se],VERIFIED_EXACT
+Batter,10,143,Dinesh Karthik,0.0826,0.0382,0.001459,0.0076,0.1575,0.0077,0.1575,0.1499,True,[post_mean +/- 1.96 * post_se],VERIFIED_EXACT
+Bowler,1,2933,Jasprit Bumrah,0.104,0.0253,0.00064,0.0543,0.1537,0.0544,0.1536,0.0994,True,[post_mean +/- 1.96 * post_se],VERIFIED_EXACT
+Bowler,2,781,Sunil Narine,0.0949,0.0254,0.000645,0.045,0.1447,0.0451,0.1447,0.0997,True,[post_mean +/- 1.96 * post_se],VERIFIED_EXACT
+Bowler,3,4722,Rashid Khan,0.0755,0.0222,0.000493,0.032,0.1191,0.032,0.119,0.0871,True,[post_mean +/- 1.96 * post_se],VERIFIED_EXACT
+Bowler,4,6256,Varun Chakravarthy,0.0743,0.0264,0.000697,0.0225,0.126,0.0226,0.126,0.1035,True,[post_mean +/- 1.96 * post_se],VERIFIED_EXACT
+Bowler,5,3644,Kuldeep Yadav,0.0625,0.0258,0.000666,0.012,0.113,0.0119,0.1131,0.101,True,[post_mean +/- 1.96 * post_se],VERIFIED_EXACT
+Bowler,6,7920,Nathan Ellis,0.0562,0.0322,0.001037,-0.0069,0.1192,-0.0069,0.1193,0.1261,False,[post_mean +/- 1.96 * post_se],VERIFIED_EXACT
+Bowler,7,8661,Matheesha Pathirana,0.0559,0.0295,0.00087,-0.002,0.1137,-0.0019,0.1137,0.1157,False,[post_mean +/- 1.96 * post_se],VERIFIED_EXACT
+Bowler,8,2490,Mohammad Nawaz,0.0544,0.034,0.001156,-0.0123,0.1211,-0.0122,0.121,0.1334,False,[post_mean +/- 1.96 * post_se],VERIFIED_EXACT
+Bowler,9,360,Bhuvneshwar Kumar,0.054,0.0251,0.00063,0.0048,0.1031,0.0048,0.1032,0.0983,True,[post_mean +/- 1.96 * post_se],VERIFIED_EXACT
+Bowler,10,4900,Wanindu Hasaranga,0.0528,0.0278,0.000773,-0.0016,0.1072,-0.0017,0.1073,0.1088,False,[post_mean +/- 1.96 * post_se],VERIFIED_EXACT

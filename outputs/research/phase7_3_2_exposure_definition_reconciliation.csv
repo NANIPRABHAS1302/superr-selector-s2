@@ -1,0 +1,21 @@
+role,primary_rank,player_id,player_name,authoritative_deliveries_dataset_count,authoritative_legal_balls,authoritative_extras_balls,decision_matrix_deliveries_count,decision_matrix_legal_balls,phase7_2_csv_total_deliveries,phase7_2_narrative_text_table_balls,narrative_text_discrepancy,reconciliation_status,exact_definition_label,matches_played,high_pressure_deliveries_p65
+Batter,1,6396,Tim David,1293,1210,83,1293,1210,1293,1466,173,EXACT_MATCH_RAW_DM_CSV_NARRATIVE_TEXT_ISOLATED,Deliveries Faced (Striker On Strike),98,467
+Batter,2,1699,Suryakumar Yadav,2848,2746,102,2848,2746,2848,2423,-425,EXACT_MATCH_RAW_DM_CSV_NARRATIVE_TEXT_ISOLATED,Deliveries Faced (Striker On Strike),139,251
+Batter,3,6281,Abhishek Sharma,2370,2239,131,2370,2239,2370,1791,-579,EXACT_MATCH_RAW_DM_CSV_NARRATIVE_TEXT_ISOLATED,Deliveries Faced (Striker On Strike),130,64
+Batter,4,4260,Heinrich Klaasen,1480,1408,72,1480,1408,1480,1469,-11,EXACT_MATCH_RAW_DM_CSV_NARRATIVE_TEXT_ISOLATED,Deliveries Faced (Striker On Strike),72,292
+Batter,5,1318,Andre Russell,785,724,61,785,724,785,895,110,EXACT_MATCH_RAW_DM_CSV_NARRATIVE_TEXT_ISOLATED,Deliveries Faced (Striker On Strike),57,383
+Batter,6,5039,Rajat Patidar,970,916,54,970,916,970,760,-210,EXACT_MATCH_RAW_DM_CSV_NARRATIVE_TEXT_ISOLATED,Deliveries Faced (Striker On Strike),48,76
+Batter,7,7897,Namboori Tilak Varma,2529,2403,126,2529,2403,2529,2367,-162,EXACT_MATCH_RAW_DM_CSV_NARRATIVE_TEXT_ISOLATED,Deliveries Faced (Striker On Strike),123,488
+Batter,8,4708,Rinku Singh,1350,1273,77,1350,1273,1350,1446,96,EXACT_MATCH_RAW_DM_CSV_NARRATIVE_TEXT_ISOLATED,Deliveries Faced (Striker On Strike),83,469
+Batter,9,6726,Romario Shepherd,727,681,46,727,681,727,884,157,EXACT_MATCH_RAW_DM_CSV_NARRATIVE_TEXT_ISOLATED,Deliveries Faced (Striker On Strike),68,516
+Batter,10,143,Dinesh Karthik,683,636,47,683,636,683,711,28,EXACT_MATCH_RAW_DM_CSV_NARRATIVE_TEXT_ISOLATED,Deliveries Faced (Striker On Strike),61,317
+Bowler,1,2933,Jasprit Bumrah,1780,1708,72,1780,1708,1780,1780,0,EXACT_MATCH_RAW_DM_CSV_NARRATIVE_TEXT_ISOLATED,Deliveries Bowled (All Deliveries),75,372
+Bowler,2,781,Sunil Narine,1553,1530,23,1553,1530,1553,1553,0,EXACT_MATCH_RAW_DM_CSV_NARRATIVE_TEXT_ISOLATED,Deliveries Bowled (All Deliveries),67,298
+Bowler,3,4722,Rashid Khan,2780,2747,33,2780,2747,2780,2780,0,EXACT_MATCH_RAW_DM_CSV_NARRATIVE_TEXT_ISOLATED,Deliveries Bowled (All Deliveries),122,555
+Bowler,4,6256,Varun Chakravarthy,2182,2128,54,2182,2128,2182,2182,0,EXACT_MATCH_RAW_DM_CSV_NARRATIVE_TEXT_ISOLATED,Deliveries Bowled (All Deliveries),95,371
+Bowler,5,3644,Kuldeep Yadav,1965,1914,51,1965,1914,1965,1965,0,EXACT_MATCH_RAW_DM_CSV_NARRATIVE_TEXT_ISOLATED,Deliveries Bowled (All Deliveries),89,248
+Bowler,6,7920,Nathan Ellis,959,916,43,959,916,959,959,0,EXACT_MATCH_RAW_DM_CSV_NARRATIVE_TEXT_ISOLATED,Deliveries Bowled (All Deliveries),43,147
+Bowler,7,8661,Matheesha Pathirana,1279,1132,147,1279,1132,1279,1279,0,EXACT_MATCH_RAW_DM_CSV_NARRATIVE_TEXT_ISOLATED,Deliveries Bowled (All Deliveries),54,358
+Bowler,8,2490,Mohammad Nawaz,1017,1004,13,1017,1004,1017,1017,0,EXACT_MATCH_RAW_DM_CSV_NARRATIVE_TEXT_ISOLATED,Deliveries Bowled (All Deliveries),52,145
+Bowler,9,360,Bhuvneshwar Kumar,2314,2221,93,2314,2221,2314,2314,0,EXACT_MATCH_RAW_DM_CSV_NARRATIVE_TEXT_ISOLATED,Deliveries Bowled (All Deliveries),101,367
+Bowler,10,4900,Wanindu Hasaranga,2053,2034,19,2053,2034,2053,2053,0,EXACT_MATCH_RAW_DM_CSV_NARRATIVE_TEXT_ISOLATED,Deliveries Bowled (All Deliveries),91,481

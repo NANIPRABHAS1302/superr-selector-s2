@@ -1,0 +1,11 @@
+rank,primary_player,primary_post_mean,primary_post_se,primary_lb,lb_player,lb_post_mean,lb_post_se,lb_value
+1,Tim David,0.1594,0.0324,0.096,Tim David,0.1594,0.0324,0.096
+2,Suryakumar Yadav,0.121,0.0217,0.0784,Suryakumar Yadav,0.121,0.0217,0.0784
+3,Abhishek Sharma,0.1096,0.0241,0.0624,Abhishek Sharma,0.1096,0.0241,0.0624
+4,Heinrich Klaasen,0.1045,0.0275,0.0507,Heinrich Klaasen,0.1045,0.0275,0.0507
+5,Andre Russell,0.0992,0.0405,0.0198,Namboori Tilak Varma,0.0896,0.0214,0.0476
+6,Rajat Patidar,0.0976,0.031,0.0368,Rajat Patidar,0.0976,0.031,0.0368
+7,Namboori Tilak Varma,0.0896,0.0214,0.0476,Jos Buttler,0.0703,0.0185,0.0342
+8,Rinku Singh,0.0873,0.03,0.0286,Sai Sudharsan,0.072,0.0195,0.0339
+9,Romario Shepherd,0.0862,0.041,0.0058,Rinku Singh,0.0873,0.03,0.0286
+10,Dinesh Karthik,0.0826,0.0382,0.0076,Phil Salt,0.0771,0.0253,0.0275

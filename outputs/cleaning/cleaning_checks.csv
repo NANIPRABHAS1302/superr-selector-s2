@@ -1,0 +1,10 @@
+check_id,description,expected,actual,status
+CLN-01,Delivery Partition Integrity (Standard + Super Over == Raw),std + so == 200999,"std=200961, so=38, total=200999",VERIFIED
+CLN-02,Legal vs Illegal Delivery Classification,"legal=192,445, illegal=8,554","legal=192,445, illegal=8,554",VERIFIED
+CLN-03,Bowler vs Non-Bowler Wicket Attribution,"total_wkts=10,881, bowler_wkts=10,272, non_bowler_wkts=609","total=10,881, bowler=10,272, non_bowler=609",VERIFIED
+CLN-04,Retired Hurt Events Classification,retired_hurt=12 (is_wicket=False),retired_hurt=12,VERIFIED
+CLN-05,Player Identity Reconciliation & Homonym Protection,"source=1,217, canonical=1,212, merges=5, homonyms=6","source=1217, canonical=1212, merges=5, homonyms=6",VERIFIED
+CLN-06,DLS Identification & Unresolved Metadata Flagging,"total_dls=38, unresolved_dls=4","total_dls=38, unresolved_dls=4",VERIFIED
+CLN-07,Venue-Par Estimation Eligibility Partition,"eligible=820, excluded=63","eligible=820, excluded=63",VERIFIED
+CLN-08,Super Over Complete Isolation from Cleaned Deliveries,"max_innings_cleaned_bbb <= 2, so_balls=38","max_innings_cleaned=2, so_balls=38",VERIFIED
+CLN-09,Preservation of All 33 Raw Ball-by-Ball Columns,All 33 raw columns present,33/33 raw columns preserved; 51 total columns,VERIFIED

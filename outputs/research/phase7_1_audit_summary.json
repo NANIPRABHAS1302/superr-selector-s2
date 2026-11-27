@@ -1,0 +1,96 @@
+{
+  "audit_phase": "7.1",
+  "audit_name": "Independent Research Manuscript Audit",
+  "audit_timestamp": "2026-11-18T19:37:00+05:30",
+  "python_version": "3.12.10",
+  "virtual_env": ".venv312",
+  "test_suite_status": {
+    "total_tests": 114,
+    "passing_tests": 114,
+    "failing_tests": 0,
+    "skipped_tests": 0,
+    "overall_status": "PASSED"
+  },
+  "corpus_verification": {
+    "total_official_deliveries": 193988,
+    "total_matches": 883,
+    "completed_first_innings_deliveries": 98441,
+    "total_batters": 824,
+    "total_bowlers": 596,
+    "primary_qualified_batters_spec2": 202,
+    "primary_qualified_bowlers_spec2": 184
+  },
+  "dismissal_and_wicket_accounting": {
+    "bowler_credited_wickets": 9899,
+    "batter_dismissals_reconciled": 10211,
+    "striker_run_outs": 312,
+    "striker_obstructing_field": 2,
+    "striker_retired_out": 3,
+    "non_striker_run_outs": 259,
+    "non_striker_retired_out": 3,
+    "total_corpus_wickets": 10478,
+    "retired_hurt_non_wickets": 11,
+    "reconciliation_equation": "10,211 batter dismissals = 9,899 bowler wickets + 312 striker run outs (exactly reconciled; 11 retired hurt excluded as non-wickets)"
+  },
+  "bayesian_variance_audit": {
+    "delivery_level_sd_batting": 1.4073,
+    "delivery_level_sd_bowling": 1.3620,
+    "unshrunk_player_mean_sd_batting": 0.7856,
+    "unshrunk_player_mean_sd_bowling": 0.2871,
+    "between_player_sd_tau": 0.0529,
+    "posterior_mean_sd_batting": 0.0200,
+    "posterior_mean_sd_bowling": 0.0253,
+    "mean_shrinkage_factor_B_batting": 0.8395,
+    "mean_shrinkage_factor_B_bowling": 0.7615,
+    "variance_compression_assessment": "REMEDIATED: Removed invalid single-percentage compression claims (97.5% and 91.2%) that conflated Level-1 delivery noise with Level-2 talent dispersion. Replaced with proper hierarchical variance decomposition."
+  },
+  "predictive_performance_reconciliation": {
+    "batting_oof_r2_situational": 0.0209,
+    "batting_oof_r2_baseline": 0.0035,
+    "batting_r2_absolute_delta_pp": 1.74,
+    "batting_brier_score": 0.0495,
+    "batting_brier_skill_score_pct": 0.68,
+    "bowling_oof_r2_situational": 0.0230,
+    "bowling_oof_r2_baseline": 0.0043,
+    "bowling_r2_absolute_delta_pp": 1.87,
+    "bowling_brier_score": 0.0482,
+    "bowling_brier_skill_score_pct": 0.55,
+    "r2_presentation_policy": "REMEDIATED: All headlines and analytical summaries lead with absolute percentage point improvements (+1.74 pp and +1.87 pp), contextualizing single-delivery stochasticity."
+  },
+  "literature_and_reference_audit": {
+    "total_references_verified": 18,
+    "literature_matrix_entries_synchronized": 18,
+    "corrected_citations": [
+      {
+        "key": "BaileyClarke2006",
+        "correction": "Corrected single author Bailey (2005) to Bailey & Clarke (2006) in Journal of Sports Science and Medicine, 5(4), 480–487 (PMC3861752)."
+      },
+      {
+        "key": "Albert2006",
+        "correction": "Corrected title and DOI to 10.2202/1559-0410.1014 in Journal of Quantitative Analysis in Sports, 2(1), Article 2."
+      },
+      {
+        "key": "SwartzEtAl2006",
+        "correction": "Corrected DOI to 10.1016/j.cor.2004.09.031 in Computers & Operations Research, 33(7), 1939–1950."
+      },
+      {
+        "key": "Silver2003",
+        "correction": "Corrected primary citation year to 2003 (Baseball Prospectus 2003, Brassey's, pp. 505–512)."
+      }
+    ]
+  },
+  "research_limitations_and_boundaries": {
+    "hyperparameter_uncertainty": "REMEDIATED: Removed unverified 2.0-2.5% figure; qualitatively stated that conditional EB standard errors neglect hyperparameter sampling variance.",
+    "composite_index_weights": "DOCUMENTED: Weights (0.45/0.35/0.20 and 0.40/0.40/0.20) confirmed as operational selector preferences rather than empirical utility optima.",
+    "evaluation_temporality": "DOCUMENTED: Confirmed retrospective evaluation boundaries; prospective forecasting requires separate dynamic transition models.",
+    "unresolved_dls_matches": "VERIFIED: Exactly 4 matches flagged with zero synthetic imputation (2 in 2022, 2 in 2023)."
+  },
+  "generated_audit_artifacts": [
+    "docs/research/phase7_1_independent_audit.md",
+    "outputs/research/phase7_1_audit_summary.json",
+    "outputs/research/reference_verification_matrix.csv",
+    "outputs/research/numerical_claim_reconciliation.csv",
+    "outputs/research/evidence_gap_register.csv"
+  ],
+  "final_decision": "READY FOR FINAL REPOSITORY PREPARATION"
+}

@@ -1,0 +1,89 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+ENV/
+env/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.coverage
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Environment variables & secrets
+.env
+.env.*
+*.env
+*.key
+*.pem
+secrets.toml
+
+# IDE and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Competition Raw Data Pack (Proprietary / Restricted Redistribution)
+Data Pack/
+*.zip
+*.tar.gz
+*.rar
+__MACOSX/
+
+# Large raw & processed delivery datasets (Restricted redistribution & >50MB GitHub limit)
+# Sourced via competition portal / organizers — see data/README.md for reproduction instructions
+data/raw/*.csv
+data/processed/ball_by_ball_cleaned.csv
+data/processed/match_state_features.csv
+data/processed/official_ipl_t20i_deliveries.csv
+data/processed/batting_contextual_value.csv
+data/processed/bowling_contextual_value.csv
+data/processed/batting_pressure_features.csv
+data/processed/bowling_pressure_features.csv
+data/processed/expected_batting_performance.csv
+data/processed/expected_bowling_performance.csv
+data/processed/developmental_deliveries.csv
+data/processed/matches_cleaned.csv
+data/reference/*.pdf
+
+# Keep lightweight processed metadata and mappings
+!data/processed/player_identity_map.csv
+!data/processed/competition_scope_summary.csv
+!data/processed/match_exclusion_log.csv
+!data/processed/official_super_over_deliveries.csv
+!data/processed/super_over_deliveries.csv
+
+# Application logs & scratch
+logs/
+*.log
+
+# Keep competition source and processed datasets out of the public repository
+data/raw/
+data/processed/
+
+# Large generated/serialized artifacts (>50 MB guard)
+outputs/**/*.parquet
+outputs/**/*.pkl
+outputs/**/*.h5
+notebooks/**/*.parquet
+notebooks/**/*.csv

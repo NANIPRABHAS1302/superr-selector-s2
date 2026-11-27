@@ -1,0 +1,21 @@
+role,primary_rank,player_id,player_name,sample_deliveries_n,within_player_sample_variance_s2,smoothed_within_variance_sm_s2,sampling_variance_se2,between_player_variance_tau2,shrinkage_to_prior_weight_B,data_weight_R,authoritative_reliability_index_R,phase7_2_narrative_text_R,phase7_3_errant_chat_R,posterior_variance,posterior_standard_error,reliability_formula_verified,status
+Batter,1,6396,Tim David,1293,2.182352,2.181585,0.001687,0.0028,0.3794,0.6206,0.6206,0.6251,,0.00105,0.0324,tau2 / (tau2 + sampling_variance),RECONCILED_EXACT
+Batter,2,1699,Suryakumar Yadav,2848,1.625371,1.625804,0.000571,0.0028,0.1714,0.8286,0.8286,0.8318,,0.000471,0.0217,tau2 / (tau2 + sampling_variance),RECONCILED_EXACT
+Batter,3,6281,Abhishek Sharma,2370,1.735706,1.73604,0.000733,0.0028,0.2097,0.7903,0.7903,0.7926,0.5074,0.000581,0.0241,tau2 / (tau2 + sampling_variance),RECONCILED_EXACT
+Batter,4,4260,Heinrich Klaasen,1480,1.533159,1.53424,0.001037,0.0028,0.273,0.727,0.727,0.7299,,0.000756,0.0275,tau2 / (tau2 + sampling_variance),RECONCILED_EXACT
+Batter,5,1318,Andre Russell,785,3.180225,3.173899,0.004043,0.0028,0.5943,0.4057,0.4057,0.4142,,0.00164,0.0405,tau2 / (tau2 + sampling_variance),RECONCILED_EXACT
+Batter,6,5039,Rajat Patidar,970,1.43299,1.435049,0.001479,0.0028,0.349,0.651,0.651,0.6568,,0.000961,0.031,tau2 / (tau2 + sampling_variance),RECONCILED_EXACT
+Batter,7,7897,Namboori Tilak Varma,2529,1.394963,1.395815,0.000552,0.0028,0.1666,0.8334,0.8334,0.8364,,0.000458,0.0214,tau2 / (tau2 + sampling_variance),RECONCILED_EXACT
+Batter,8,4708,Rinku Singh,1350,1.794901,1.795312,0.00133,0.0028,0.3252,0.6748,0.6748,0.6786,,0.0009,0.03,tau2 / (tau2 + sampling_variance),RECONCILED_EXACT
+Batter,9,6726,Romario Shepherd,727,3.136879,3.130288,0.004306,0.0028,0.6094,0.3906,0.3906,0.3996,,0.001681,0.041,tau2 / (tau2 + sampling_variance),RECONCILED_EXACT
+Batter,10,143,Dinesh Karthik,683,2.124484,2.123374,0.003109,0.0028,0.5297,0.4703,0.4703,0.4788,,0.001459,0.0382,tau2 / (tau2 + sampling_variance),RECONCILED_EXACT
+Bowler,1,2933,Jasprit Bumrah,1780,1.489016,1.489831,0.000837,0.0028,0.2324,0.7676,0.7676,0.7676,,0.00064,0.0253,tau2 / (tau2 + sampling_variance),RECONCILED_EXACT
+Bowler,2,781,Sunil Narine,1553,1.311246,1.312636,0.000845,0.0028,0.2342,0.7658,0.7658,0.7658,,0.000645,0.0254,tau2 / (tau2 + sampling_variance),RECONCILED_EXACT
+Bowler,3,4722,Rashid Khan,2780,1.675015,1.67527,0.000603,0.0028,0.179,0.821,0.821,0.821,,0.000493,0.0222,tau2 / (tau2 + sampling_variance),RECONCILED_EXACT
+Bowler,4,6256,Varun Chakravarthy,2182,2.038464,2.038123,0.000934,0.0028,0.2526,0.7474,0.7474,0.7474,,0.000697,0.0264,tau2 / (tau2 + sampling_variance),RECONCILED_EXACT
+Bowler,5,3644,Kuldeep Yadav,1965,1.715789,1.716066,0.000873,0.0028,0.2401,0.7599,0.7599,0.7599,,0.000666,0.0258,tau2 / (tau2 + sampling_variance),RECONCILED_EXACT
+Bowler,6,7920,Nathan Ellis,959,1.585473,1.586582,0.001654,0.0028,0.3744,0.6256,0.6256,0.6256,,0.001037,0.0322,tau2 / (tau2 + sampling_variance),RECONCILED_EXACT
+Bowler,7,8661,Matheesha Pathirana,1279,1.626589,1.627293,0.001272,0.0028,0.3152,0.6848,0.6848,0.6848,,0.00087,0.0295,tau2 / (tau2 + sampling_variance),RECONCILED_EXACT
+Bowler,8,2490,Mohammad Nawaz,1017,2.028111,2.027421,0.001994,0.0028,0.419,0.581,0.581,0.581,,0.001156,0.034,tau2 / (tau2 + sampling_variance),RECONCILED_EXACT
+Bowler,9,360,Bhuvneshwar Kumar,2314,1.883165,1.883112,0.000814,0.0028,0.2274,0.7726,0.7726,0.7726,,0.00063,0.0251,tau2 / (tau2 + sampling_variance),RECONCILED_EXACT
+Bowler,10,4900,Wanindu Hasaranga,2053,2.195169,2.194502,0.001069,0.0028,0.2788,0.7212,0.7212,0.7212,,0.000773,0.0278,tau2 / (tau2 + sampling_variance),RECONCILED_EXACT

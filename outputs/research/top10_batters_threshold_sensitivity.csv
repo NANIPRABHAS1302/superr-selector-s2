@@ -1,0 +1,41 @@
+rank_at_thresh,player_id,player_name,bayesian_posterior_mean,high_pressure_deliveries,matches_played,threshold_hp_balls
+1,6396,Tim David,0.1594,467,98,60
+2,1699,Suryakumar Yadav,0.121,251,139,60
+3,6281,Abhishek Sharma,0.1096,64,130,60
+4,4260,Heinrich Klaasen,0.1045,292,72,60
+5,1318,Andre Russell,0.0992,383,57,60
+6,5039,Rajat Patidar,0.0976,76,48,60
+7,7897,Namboori Tilak Varma,0.0896,488,123,60
+8,4708,Rinku Singh,0.0873,469,83,60
+9,6726,Romario Shepherd,0.0862,516,68,60
+10,143,Dinesh Karthik,0.0826,317,61,60
+1,6396,Tim David,0.1594,467,98,90
+2,1699,Suryakumar Yadav,0.121,251,139,90
+3,4260,Heinrich Klaasen,0.1045,292,72,90
+4,1318,Andre Russell,0.0992,383,57,90
+5,7897,Namboori Tilak Varma,0.0896,488,123,90
+6,4708,Rinku Singh,0.0873,469,83,90
+7,6726,Romario Shepherd,0.0862,516,68,90
+8,143,Dinesh Karthik,0.0826,317,61,90
+9,8,Mahendra Singh Dhoni,0.0726,338,48,90
+10,4986,Rovman Powell,0.0706,537,100,90
+1,6396,Tim David,0.1594,467,98,120
+2,1699,Suryakumar Yadav,0.121,251,139,120
+3,4260,Heinrich Klaasen,0.1045,292,72,120
+4,1318,Andre Russell,0.0992,383,57,120
+5,7897,Namboori Tilak Varma,0.0896,488,123,120
+6,4708,Rinku Singh,0.0873,469,83,120
+7,6726,Romario Shepherd,0.0862,516,68,120
+8,143,Dinesh Karthik,0.0826,317,61,120
+9,8,Mahendra Singh Dhoni,0.0726,338,48,120
+10,4986,Rovman Powell,0.0706,537,100,120
+1,6396,Tim David,0.1594,467,98,150
+2,1699,Suryakumar Yadav,0.121,251,139,150
+3,4260,Heinrich Klaasen,0.1045,292,72,150
+4,1318,Andre Russell,0.0992,383,57,150
+5,7897,Namboori Tilak Varma,0.0896,488,123,150
+6,4708,Rinku Singh,0.0873,469,83,150
+7,6726,Romario Shepherd,0.0862,516,68,150
+8,143,Dinesh Karthik,0.0826,317,61,150
+9,8,Mahendra Singh Dhoni,0.0726,338,48,150
+10,4986,Rovman Powell,0.0706,537,100,150

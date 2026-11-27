@@ -1,0 +1,243 @@
+{
+  "generated_at_utc": "2026-11-18T05:22:33.886294+00:00",
+  "raw_dir": "data\\raw",
+  "data_pack_dir": "Data Pack",
+  "total_files": 6,
+  "total_rows": 237170,
+  "total_bytes": 42639503,
+  "all_match_data_pack_sha256": true,
+  "datasets": {
+    "competitions.csv": {
+      "filename": "competitions.csv",
+      "rows": 141,
+      "columns": 4,
+      "column_names": [
+        "comp_id",
+        "comp_name",
+        "match_format",
+        "season"
+      ],
+      "size_bytes": 7624,
+      "sha256": "507ceb7189f972d4e4f299ddcfc97f3c3247af1913f6291106f161fa8353fd9b",
+      "matches_data_pack": true,
+      "primary_key": [
+        "comp_id"
+      ],
+      "unique_primary_keys": 141,
+      "exact_duplicate_rows": 0,
+      "duplicate_primary_keys": 0,
+      "scope_summary": {
+        "match_formats": {
+          "T20I": 134,
+          "T20": 7
+        },
+        "seasons": {
+          "2024": 33,
+          "2025": 33,
+          "2026": 25,
+          "2022": 25,
+          "2023": 20,
+          "2022/23": 3,
+          "2023/24": 1,
+          "2024/25": 1
+        }
+      }
+    },
+    "teams.csv": {
+      "filename": "teams.csv",
+      "rows": 353,
+      "columns": 3,
+      "column_names": [
+        "comp_id",
+        "team_id",
+        "team_name"
+      ],
+      "size_bytes": 6922,
+      "sha256": "a65e5922a9b3bf49247b24fc9471782e700efb31f8dcc5042923238b87c50a5d",
+      "matches_data_pack": true,
+      "primary_key": [
+        "comp_id",
+        "team_id"
+      ],
+      "unique_primary_keys": 353,
+      "exact_duplicate_rows": 0,
+      "duplicate_primary_keys": 0,
+      "scope_summary": {
+        "unique_competitions": 141,
+        "unique_teams": 38
+      }
+    },
+    "matches.csv": {
+      "filename": "matches.csv",
+      "rows": 883,
+      "columns": 22,
+      "column_names": [
+        "match_id",
+        "comp_id",
+        "match_number",
+        "match_date",
+        "stage",
+        "venue_id",
+        "venue_country",
+        "home_team_id",
+        "home_team",
+        "away_team_id",
+        "away_team",
+        "home_team_captain_id",
+        "away_team_captain_id",
+        "toss_win_team_id",
+        "toss_opted",
+        "man_of_the_match",
+        "first_inn_revised_overs",
+        "second_inn_revised_overs",
+        "revised_target",
+        "knock_out",
+        "win_team_id",
+        "result"
+      ],
+      "size_bytes": 123864,
+      "sha256": "bb100ab84b8b9a15160c1f2315cf675210131a30e779ec5079fd5403dcf56eef",
+      "matches_data_pack": true,
+      "primary_key": [
+        "match_id"
+      ],
+      "unique_primary_keys": 883,
+      "exact_duplicate_rows": 0,
+      "duplicate_primary_keys": 0,
+      "scope_summary": {
+        "unique_competitions": 138,
+        "date_min": "2022-01-22",
+        "date_max": "2026-11-01",
+        "stages": {
+          "League": 620,
+          "Others": 226,
+          "Final": 12,
+          "Qualifier": 10,
+          "Super 4": 6,
+          "Eliminator": 5,
+          "Semi Final": 4
+        }
+      }
+    },
+    "playing_eleven.csv": {
+      "filename": "playing_eleven.csv",
+      "rows": 28381,
+      "columns": 9,
+      "column_names": [
+        "match_id",
+        "team_id",
+        "player_id",
+        "batting_order",
+        "is_played",
+        "is_captain",
+        "is_wk",
+        "is_impact",
+        "is_impact_off"
+      ],
+      "size_bytes": 966287,
+      "sha256": "7517c73722a28d5d61c808ccf0cbed315a8780586d02e946eb9a7f5daf011c27",
+      "matches_data_pack": true,
+      "primary_key": [
+        "match_id",
+        "team_id",
+        "player_id"
+      ],
+      "unique_primary_keys": 28341,
+      "exact_duplicate_rows": 0,
+      "duplicate_primary_keys": 40,
+      "scope_summary": {
+        "unique_matches": 880,
+        "unique_teams": 38,
+        "unique_players": 1082
+      }
+    },
+    "competition_team_player_mapping.csv": {
+      "filename": "competition_team_player_mapping.csv",
+      "rows": 6413,
+      "columns": 6,
+      "column_names": [
+        "comp_id",
+        "comp_name",
+        "team_id",
+        "team_name",
+        "player_id",
+        "player_name"
+      ],
+      "size_bytes": 462969,
+      "sha256": "1ded4e42a933618572d6e2c3a521c3257eb1844fab4456d567d77cbb2d3bbb12",
+      "matches_data_pack": true,
+      "primary_key": [
+        "comp_id",
+        "team_id",
+        "player_id"
+      ],
+      "unique_primary_keys": 6413,
+      "exact_duplicate_rows": 0,
+      "duplicate_primary_keys": 0,
+      "scope_summary": {
+        "unique_competitions": 140,
+        "unique_teams": 38,
+        "unique_players": 1217,
+        "unique_player_names": 1210
+      }
+    },
+    "ball_by_ball.csv": {
+      "filename": "ball_by_ball.csv",
+      "rows": 200999,
+      "columns": 33,
+      "column_names": [
+        "match_id",
+        "innings",
+        "overid",
+        "over_ball_num",
+        "innings_ball_num",
+        "batting_team_id",
+        "bowling_team_id",
+        "striker_id",
+        "striker_name",
+        "non_striker_id",
+        "non_striker_name",
+        "bowler_id",
+        "bowler_name",
+        "batting_type",
+        "bowling_type",
+        "batting_order",
+        "runs",
+        "is_four",
+        "is_six",
+        "is_wicket",
+        "dismissal_type_id",
+        "dismissal_type",
+        "dismissed_player_id",
+        "extras_type",
+        "extras1_runs",
+        "extras_2_runs",
+        "pace_or_spin",
+        "bowl_speed",
+        "stroke",
+        "delivery_style",
+        "over_or_around",
+        "on_or_off",
+        "delivery_ist_time"
+      ],
+      "size_bytes": 41071837,
+      "sha256": "01e2b4379edfbab6a6e456d304cb3c70f554cb312ef93d9588f3f32a82cb396e",
+      "matches_data_pack": true,
+      "primary_key": [
+        "match_id",
+        "innings",
+        "innings_ball_num"
+      ],
+      "unique_primary_keys": 200999,
+      "exact_duplicate_rows": 0,
+      "duplicate_primary_keys": 0,
+      "scope_summary": {
+        "unique_matches": 867,
+        "unique_innings_groups": 1724,
+        "unique_players_all_roles": 959,
+        "legal_deliveries": 192445,
+        "illegal_deliveries": 8554
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+role,population_scope,player_count,prior_mean_mu0,between_player_variance_tau2,between_player_sd_tau,pooled_within_variance,mean_posterior_mean,sd_posterior_mean,mean_reliability_R
+Batting,Full_Population_Ge10Balls,683,0.015742,0.00276,0.0525,1.934,0.0152,0.02,0.1605
+Bowling,Full_Population_Ge10Balls,562,-0.015657,0.002764,0.0526,1.8522,-0.0163,0.0253,0.2385
+Batting,Qualified_Players_Only_Spec2,202,0.046023,0.001826,0.0427,1.994,0.046,0.0214,0.2765
+Bowling,Qualified_Players_Only_Spec2,184,0.00254,0.002085,0.0457,1.8598,0.0025,0.0299,0.4369

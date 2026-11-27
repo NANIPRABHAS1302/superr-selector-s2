@@ -1,0 +1,6 @@
+validation_split,training_period,validation_period,train_matches,val_matches,train_deliveries,val_deliveries,temporal_r2,temporal_mae,temporal_rmse,temporal_bias,comparison_groupkfold_r2
+Expanding_Window_Val_2023,2022 to 2022,2023,173,132,21614,16470,0.8283,17.0598,23.1186,-2.823,0.823
+Expanding_Window_Val_2024,2022 to 2023,2024,305,170,38084,21176,0.7983,17.9719,25.4651,-2.6001,0.823
+Expanding_Window_Val_2025,2022 to 2024,2025,475,181,59260,22464,0.8233,16.773,23.5724,0.6315,0.823
+Expanding_Window_Val_2026,2022 to 2025,2026,656,134,81724,16717,0.8128,18.597,25.8609,-5.7992,0.823
+Consolidated_Temporal_OOF,Expanding Chronological,2023 to 2026,656,617,81758,76827,0.8153,17.5618,24.5217,-2.3991,0.823

@@ -1,0 +1,189 @@
+{
+  "pipeline_phase": "Phase 5 - Composite Index Construction & Player Decision Matrix",
+  "timestamp_utc": "2026-11-18T11:14:13.780945+00:00",
+  "scope": {
+    "competitions": [
+      "IPL",
+      "T20I"
+    ],
+    "period": "2022-2026",
+    "total_official_deliveries": 193988,
+    "developmental_included": false,
+    "super_overs_included": false
+  },
+  "populations": {
+    "batters": {
+      "total_unique_players": 824,
+      "primary_qualified_spec2": 202,
+      "disqualified_count": 622,
+      "qualification_rate_pct": 24.51,
+      "tier_1_elite_count": 14,
+      "tier_2_specialist_count": 46,
+      "tier_3_solid_count": 109,
+      "tier_4_replacement_count": 33,
+      "top_5_posterior_mean": [
+        {
+          "rank": 1,
+          "player_name": "Tim David",
+          "player_id": 6396,
+          "posterior_mean": 0.1594,
+          "posterior_se": 0.0324,
+          "ci_95_lower": 0.096,
+          "reliability_R": 0.6206,
+          "deliveries_faced": 1293,
+          "hp_deliveries": 467,
+          "tier": "Tier_1_Elite_Reliable"
+        },
+        {
+          "rank": 2,
+          "player_name": "Suryakumar Yadav",
+          "player_id": 1699,
+          "posterior_mean": 0.121,
+          "posterior_se": 0.0217,
+          "ci_95_lower": 0.0784,
+          "reliability_R": 0.8286,
+          "deliveries_faced": 2848,
+          "hp_deliveries": 251,
+          "tier": "Tier_1_Elite_Reliable"
+        },
+        {
+          "rank": 3,
+          "player_name": "Abhishek Sharma",
+          "player_id": 6281,
+          "posterior_mean": 0.1096,
+          "posterior_se": 0.0241,
+          "ci_95_lower": 0.0624,
+          "reliability_R": 0.7903,
+          "deliveries_faced": 2370,
+          "hp_deliveries": 64,
+          "tier": "Tier_1_Elite_Reliable"
+        },
+        {
+          "rank": 4,
+          "player_name": "Heinrich Klaasen",
+          "player_id": 4260,
+          "posterior_mean": 0.1045,
+          "posterior_se": 0.0275,
+          "ci_95_lower": 0.0507,
+          "reliability_R": 0.727,
+          "deliveries_faced": 1480,
+          "hp_deliveries": 292,
+          "tier": "Tier_1_Elite_Reliable"
+        },
+        {
+          "rank": 5,
+          "player_name": "Andre Russell",
+          "player_id": 1318,
+          "posterior_mean": 0.0992,
+          "posterior_se": 0.0405,
+          "ci_95_lower": 0.0198,
+          "reliability_R": 0.4057,
+          "deliveries_faced": 785,
+          "hp_deliveries": 383,
+          "tier": "Tier_2_High_Impact_Specialist"
+        }
+      ]
+    },
+    "bowlers": {
+      "total_unique_players": 596,
+      "primary_qualified_spec2": 184,
+      "disqualified_count": 412,
+      "qualification_rate_pct": 30.87,
+      "tier_1_elite_count": 18,
+      "tier_2_specialist_count": 21,
+      "tier_3_solid_count": 38,
+      "tier_4_replacement_count": 107,
+      "top_5_posterior_mean": [
+        {
+          "rank": 1,
+          "player_name": "Jasprit Bumrah",
+          "player_id": 2933,
+          "posterior_mean": 0.104,
+          "posterior_se": 0.0253,
+          "ci_95_lower": 0.0543,
+          "reliability_R": 0.7676,
+          "deliveries_bowled": 1780,
+          "hp_deliveries": 372,
+          "tier": "Tier_1_Elite_Reliable"
+        },
+        {
+          "rank": 2,
+          "player_name": "Sunil Narine",
+          "player_id": 781,
+          "posterior_mean": 0.0949,
+          "posterior_se": 0.0254,
+          "ci_95_lower": 0.045,
+          "reliability_R": 0.7658,
+          "deliveries_bowled": 1553,
+          "hp_deliveries": 298,
+          "tier": "Tier_1_Elite_Reliable"
+        },
+        {
+          "rank": 3,
+          "player_name": "Rashid Khan",
+          "player_id": 4722,
+          "posterior_mean": 0.0755,
+          "posterior_se": 0.0222,
+          "ci_95_lower": 0.032,
+          "reliability_R": 0.821,
+          "deliveries_bowled": 2780,
+          "hp_deliveries": 555,
+          "tier": "Tier_1_Elite_Reliable"
+        },
+        {
+          "rank": 4,
+          "player_name": "Varun Chakravarthy",
+          "player_id": 6256,
+          "posterior_mean": 0.0743,
+          "posterior_se": 0.0264,
+          "ci_95_lower": 0.0225,
+          "reliability_R": 0.7474,
+          "deliveries_bowled": 2182,
+          "hp_deliveries": 371,
+          "tier": "Tier_1_Elite_Reliable"
+        },
+        {
+          "rank": 5,
+          "player_name": "Kuldeep Yadav",
+          "player_id": 3644,
+          "posterior_mean": 0.0625,
+          "posterior_se": 0.0258,
+          "ci_95_lower": 0.012,
+          "reliability_R": 0.7599,
+          "deliveries_bowled": 1965,
+          "hp_deliveries": 248,
+          "tier": "Tier_1_Elite_Reliable"
+        }
+      ]
+    }
+  },
+  "eligibility_threshold_specifications": {
+    "spec_1_lenient": {
+      "min_hp_balls": 30,
+      "min_matches": 5
+    },
+    "spec_2_moderate_primary": {
+      "min_hp_balls": 60,
+      "min_matches": 5,
+      "recommended": true
+    },
+    "spec_3_strict": {
+      "min_hp_balls": 100,
+      "min_matches": 8
+    }
+  },
+  "sensitivity_correlations": {
+    "batting_primary_vs_lower_bound_spearman": 0.9334,
+    "batting_primary_vs_metric_b_spearman": 0.9338,
+    "bowling_primary_vs_lower_bound_spearman": 0.9558,
+    "bowling_primary_vs_metric_b_spearman": 0.9728
+  },
+  "figures_generated": [
+    "batter_performance_uncertainty.png",
+    "bowler_performance_uncertainty.png",
+    "pressure_contribution_distribution.png",
+    "sample_size_vs_posterior_uncertainty.png",
+    "eligibility_coverage_curve.png",
+    "metric_ranking_sensitivity.png"
+  ]
+}

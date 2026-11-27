@@ -1,0 +1,21 @@
+role,player_id,player_name,total_deliveries_dataset,legal_deliveries,illegal_deliveries,innings_1_deliveries,innings_2_deliveries,all_innings_included_flag,distinct_matches_count,hp_deliveries_p65_authoritative,hp_deliveries_p60,hp_deliveries_p55,dm_high_pressure_deliveries,exposure_exact_match_flag,pressure_column_verified,pressure_cutoff_verified
+Batter,6396,Tim David,1293,1210,83,677,616,True,98,467,614,785,467,True,batting_pressure,>= 0.65
+Batter,1699,Suryakumar Yadav,2848,2746,102,1440,1408,True,139,251,496,792,251,True,batting_pressure,>= 0.65
+Batter,6281,Abhishek Sharma,2370,2239,131,1291,1079,True,130,64,110,251,64,True,batting_pressure,>= 0.65
+Batter,4260,Heinrich Klaasen,1480,1408,72,903,577,True,72,292,434,628,292,True,batting_pressure,>= 0.65
+Batter,1318,Andre Russell,785,724,61,484,301,True,57,383,517,582,383,True,batting_pressure,>= 0.65
+Batter,5039,Rajat Patidar,970,916,54,652,318,True,48,76,149,268,76,True,batting_pressure,>= 0.65
+Batter,7897,Namboori Tilak Varma,2529,2403,126,1185,1344,True,123,488,763,1041,488,True,batting_pressure,>= 0.65
+Batter,4708,Rinku Singh,1350,1273,77,847,503,True,83,469,620,766,469,True,batting_pressure,>= 0.65
+Batter,6726,Romario Shepherd,727,681,46,376,351,True,68,516,584,626,516,True,batting_pressure,>= 0.65
+Batter,143,Dinesh Karthik,683,636,47,435,248,True,61,317,418,508,317,True,batting_pressure,>= 0.65
+Bowler,2933,Jasprit Bumrah,1780,1708,72,963,817,True,75,372,565,815,372,True,bowling_pressure,>= 0.65
+Bowler,781,Sunil Narine,1553,1530,23,806,747,True,67,298,461,682,298,True,bowling_pressure,>= 0.65
+Bowler,4722,Rashid Khan,2780,2747,33,1367,1413,True,122,555,819,1171,555,True,bowling_pressure,>= 0.65
+Bowler,6256,Varun Chakravarthy,2182,2128,54,1064,1118,True,95,371,576,797,371,True,bowling_pressure,>= 0.65
+Bowler,3644,Kuldeep Yadav,1965,1914,51,1179,786,True,89,248,452,719,248,True,bowling_pressure,>= 0.65
+Bowler,7920,Nathan Ellis,959,916,43,579,380,True,43,147,248,390,147,True,bowling_pressure,>= 0.65
+Bowler,8661,Matheesha Pathirana,1279,1132,147,585,694,True,54,358,473,649,358,True,bowling_pressure,>= 0.65
+Bowler,2490,Mohammad Nawaz,1017,1004,13,415,602,True,52,145,248,459,145,True,bowling_pressure,>= 0.65
+Bowler,360,Bhuvneshwar Kumar,2314,2221,93,1139,1175,True,101,367,523,759,367,True,bowling_pressure,>= 0.65
+Bowler,4900,Wanindu Hasaranga,2053,2034,19,993,1060,True,91,481,676,937,481,True,bowling_pressure,>= 0.65

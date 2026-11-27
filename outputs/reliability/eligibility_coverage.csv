@@ -1,0 +1,85 @@
+role,filter_type,min_balls,min_matches,min_seasons,surviving_players,pct_all_players
+Batting,Overall Balls,1,1,1,824,100.0
+Batting,High-Pressure Balls (tau>=0.65),1,1,1,730,88.6
+Batting,Overall Balls,1,5,1,482,58.5
+Batting,High-Pressure Balls (tau>=0.65),1,5,1,460,55.8
+Batting,Overall Balls,1,10,1,328,39.8
+Batting,High-Pressure Balls (tau>=0.65),1,10,1,322,39.1
+Batting,Overall Balls,20,1,1,594,72.1
+Batting,High-Pressure Balls (tau>=0.65),20,1,1,391,47.5
+Batting,Overall Balls,20,5,1,472,57.3
+Batting,High-Pressure Balls (tau>=0.65),20,5,1,355,43.1
+Batting,Overall Balls,20,10,1,328,39.8
+Batting,High-Pressure Balls (tau>=0.65),20,10,1,278,33.7
+Batting,Overall Balls,30,1,1,525,63.7
+Batting,High-Pressure Balls (tau>=0.65),30,1,1,327,39.7
+Batting,Overall Balls,30,5,1,448,54.4
+Batting,High-Pressure Balls (tau>=0.65),30,5,1,309,37.5
+Batting,Overall Balls,30,10,1,326,39.6
+Batting,High-Pressure Balls (tau>=0.65),30,10,1,263,31.9
+Batting,Overall Balls,50,1,1,429,52.1
+Batting,High-Pressure Balls (tau>=0.65),50,1,1,226,27.4
+Batting,Overall Balls,50,5,1,402,48.8
+Batting,High-Pressure Balls (tau>=0.65),50,5,1,225,27.3
+Batting,Overall Balls,50,10,1,314,38.1
+Batting,High-Pressure Balls (tau>=0.65),50,10,1,212,25.7
+Batting,Overall Balls,60,1,1,396,48.1
+Batting,High-Pressure Balls (tau>=0.65),60,1,1,202,24.5
+Batting,Overall Balls,60,5,1,383,46.5
+Batting,High-Pressure Balls (tau>=0.65),60,5,1,202,24.5
+Batting,Overall Balls,60,10,1,306,37.1
+Batting,High-Pressure Balls (tau>=0.65),60,10,1,195,23.7
+Batting,Overall Balls,100,1,1,309,37.5
+Batting,High-Pressure Balls (tau>=0.65),100,1,1,124,15.0
+Batting,Overall Balls,100,5,1,307,37.3
+Batting,High-Pressure Balls (tau>=0.65),100,5,1,124,15.0
+Batting,Overall Balls,100,10,1,276,33.5
+Batting,High-Pressure Balls (tau>=0.65),100,10,1,124,15.0
+Batting,Overall Balls,150,1,1,251,30.5
+Batting,High-Pressure Balls (tau>=0.65),150,1,1,75,9.1
+Batting,Overall Balls,150,5,1,251,30.5
+Batting,High-Pressure Balls (tau>=0.65),150,5,1,75,9.1
+Batting,Overall Balls,150,10,1,240,29.1
+Batting,High-Pressure Balls (tau>=0.65),150,10,1,75,9.1
+Bowling,Overall Balls,1,1,1,596,100.0
+Bowling,High-Pressure Balls (tau>=0.65),1,1,1,498,83.6
+Bowling,Overall Balls,1,5,1,351,58.9
+Bowling,High-Pressure Balls (tau>=0.65),1,5,1,343,57.6
+Bowling,Overall Balls,1,10,1,252,42.3
+Bowling,High-Pressure Balls (tau>=0.65),1,10,1,250,41.9
+Bowling,Overall Balls,20,1,1,521,87.4
+Bowling,High-Pressure Balls (tau>=0.65),20,1,1,316,53.0
+Bowling,Overall Balls,20,5,1,351,58.9
+Bowling,High-Pressure Balls (tau>=0.65),20,5,1,285,47.8
+Bowling,Overall Balls,20,10,1,252,42.3
+Bowling,High-Pressure Balls (tau>=0.65),20,10,1,231,38.8
+Bowling,Overall Balls,30,1,1,485,81.4
+Bowling,High-Pressure Balls (tau>=0.65),30,1,1,261,43.8
+Bowling,Overall Balls,30,5,1,351,58.9
+Bowling,High-Pressure Balls (tau>=0.65),30,5,1,256,43.0
+Bowling,Overall Balls,30,10,1,252,42.3
+Bowling,High-Pressure Balls (tau>=0.65),30,10,1,216,36.2
+Bowling,Overall Balls,50,1,1,413,69.3
+Bowling,High-Pressure Balls (tau>=0.65),50,1,1,199,33.4
+Bowling,Overall Balls,50,5,1,345,57.9
+Bowling,High-Pressure Balls (tau>=0.65),50,5,1,199,33.4
+Bowling,Overall Balls,50,10,1,252,42.3
+Bowling,High-Pressure Balls (tau>=0.65),50,10,1,190,31.9
+Bowling,Overall Balls,60,1,1,391,65.6
+Bowling,High-Pressure Balls (tau>=0.65),60,1,1,184,30.9
+Bowling,Overall Balls,60,5,1,341,57.2
+Bowling,High-Pressure Balls (tau>=0.65),60,5,1,184,30.9
+Bowling,Overall Balls,60,10,1,252,42.3
+Bowling,High-Pressure Balls (tau>=0.65),60,10,1,181,30.4
+Bowling,Overall Balls,100,1,1,321,53.9
+Bowling,High-Pressure Balls (tau>=0.65),100,1,1,120,20.1
+Bowling,Overall Balls,100,5,1,319,53.5
+Bowling,High-Pressure Balls (tau>=0.65),100,5,1,120,20.1
+Bowling,Overall Balls,100,10,1,249,41.8
+Bowling,High-Pressure Balls (tau>=0.65),100,10,1,120,20.1
+Bowling,Overall Balls,150,1,1,260,43.6
+Bowling,High-Pressure Balls (tau>=0.65),150,1,1,75,12.6
+Bowling,Overall Balls,150,5,1,260,43.6
+Bowling,High-Pressure Balls (tau>=0.65),150,5,1,75,12.6
+Bowling,Overall Balls,150,10,1,238,39.9
+Bowling,High-Pressure Balls (tau>=0.65),150,10,1,75,12.6

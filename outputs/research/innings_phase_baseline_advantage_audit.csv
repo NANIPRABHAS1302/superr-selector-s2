@@ -1,0 +1,4 @@
+innings_phase,balls,bat_actual_runs_mean,bat_expected_runs_mean,bat_scoring_raa_mean,bat_dismissal_cost_mean,bat_unweighted_raa_mean,bat_unweighted_raa_std,bat_pressure_mean,bat_hp_balls_share,bow_actual_conceded_mean,bow_expected_conceded_mean,bow_suppression_raa_mean,bow_wicket_gain_mean,bow_unweighted_raa_mean,bow_unweighted_raa_std,bow_pressure_mean,bow_hp_balls_share
+Powerplay,61772,1.309,1.2622,0.046849,0.0179,0.028969,3.2099,0.4334,0.0564,1.3606,1.3606,-1.9e-05,-0.0004,-0.000455,3.2007,0.4483,0.0965
+Middle,89289,1.2926,1.2498,0.042806,0.0134,0.029405,2.4013,0.4944,0.1859,1.333,1.3331,6.3e-05,0.002,0.002024,2.3958,0.5307,0.1778
+Death,42927,1.5096,1.4235,0.086124,0.0085,0.077617,2.3197,0.6187,0.4893,1.5794,1.5793,-5.3e-05,-0.0052,-0.005287,2.3081,0.5739,0.3334

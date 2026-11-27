@@ -1,0 +1,9 @@
+scenario_id,innings,description,batting_pressure,bowling_pressure,pressure_differential (bat - bowl),stage_escalation,wkt_or_depth_stress
+INN1_DOMINATING,1,First innings scoring well above par with few wickets lost (100/1 in 10 ov),0.29,0.6065,-0.3165,0.4952,0.1419
+INN1_COLLAPSE,1,First innings significantly below par with several wickets lost (50/5 in 10 ov),0.7907,0.3145,0.4762,0.4952,0.9569
+INN1_ANCHORED_SLOW,1,First innings below par but wickets preserved (60/1 in 10 ov),0.4373,0.4382,-0.0009,0.4952,0.1419
+INN1_AGGRESSIVE_FRAGILE,1,First innings above par but wickets lost (100/5 in 10 ov),0.616,0.5142,0.1018,0.4952,0.9569
+INN2_EASY_CHASE,2,Comfortable run chase: needing 30 off 30 balls with 8 wickets in hand (RRR 6.0),0.2892,0.9019,-0.6127,0.7348,0.1192
+INN2_TIGHT_FINISH,2,Difficult/tight chase: needing 24 off 12 balls with 6 wickets in hand (RRR 12.0),0.6801,0.5114,0.1687,0.8912,0.3729
+INN2_NEAR_IMPOSSIBLE,2,Near-impossible chase: needing 45 off 6 balls with 8 wickets down (RRR 45.0),0.6953,0.2478,0.4475,0.9452,0.9543
+INN2_UNRESOLVED_DLS,2,Unresolved DLS match (Match 20182) missing revised targets,0.5588,0.663,-0.1042,0.5875,0.53

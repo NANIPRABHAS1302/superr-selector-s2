@@ -1,0 +1,31 @@
+role,player_id,player_name,recalculated_primary_rank,exported_primary_rank,primary_rank_discrepancy,recalculated_lower_bound_rank,exported_lower_bound_rank,lower_bound_rank_discrepancy,posterior_mean,ci_95_lower,reliability_R,decision_tier,rank_integrity_status
+Batting,6396,Tim David,1,1,0,1,1,0,0.1594,0.096,0.6206,Tier_1_Elite_Reliable,PERFECT_MATCH
+Batting,1699,Suryakumar Yadav,2,2,0,2,2,0,0.121,0.0784,0.8286,Tier_1_Elite_Reliable,PERFECT_MATCH
+Batting,6281,Abhishek Sharma,3,3,0,3,3,0,0.1096,0.0624,0.7903,Tier_1_Elite_Reliable,PERFECT_MATCH
+Batting,4260,Heinrich Klaasen,4,4,0,4,4,0,0.1045,0.0507,0.727,Tier_1_Elite_Reliable,PERFECT_MATCH
+Batting,1318,Andre Russell,5,5,0,11,11,0,0.0992,0.0198,0.4057,Tier_2_High_Impact_Specialist,PERFECT_MATCH
+Batting,5039,Rajat Patidar,6,6,0,6,6,0,0.0976,0.0368,0.651,Tier_1_Elite_Reliable,PERFECT_MATCH
+Batting,7897,Namboori Tilak Varma,7,7,0,5,5,0,0.0896,0.0476,0.8334,Tier_1_Elite_Reliable,PERFECT_MATCH
+Batting,4708,Rinku Singh,8,8,0,9,9,0,0.0873,0.0286,0.6748,Tier_1_Elite_Reliable,PERFECT_MATCH
+Batting,6726,Romario Shepherd,9,9,0,21,21,0,0.0862,0.0058,0.3906,Tier_2_High_Impact_Specialist,PERFECT_MATCH
+Batting,143,Dinesh Karthik,10,10,0,20,20,0,0.0826,0.0076,0.4703,Tier_2_High_Impact_Specialist,PERFECT_MATCH
+Batting,494,Kieron Pollard,198,198,0,198,198,0,-0.028,-0.1165,0.2627,Tier_4_Replacement_Level,PERFECT_MATCH
+Batting,4900,Wanindu Hasaranga,199,199,0,197,197,0,-0.0288,-0.1151,0.2965,Tier_4_Replacement_Level,PERFECT_MATCH
+Batting,3644,Kuldeep Yadav,200,200,0,201,201,0,-0.0308,-0.1248,0.1659,Tier_4_Replacement_Level,PERFECT_MATCH
+Batting,4219,Krunal Pandya,201,201,0,184,184,0,-0.0316,-0.1045,0.4988,Tier_4_Replacement_Level,PERFECT_MATCH
+Batting,19316,Maheesh Theekshana,202,202,0,202,202,0,-0.0524,-0.1488,0.1235,Tier_4_Replacement_Level,PERFECT_MATCH
+Bowling,2933,Jasprit Bumrah,1,1,0,1,1,0,0.104,0.0543,0.7676,Tier_1_Elite_Reliable,PERFECT_MATCH
+Bowling,781,Sunil Narine,2,2,0,2,2,0,0.0949,0.045,0.7658,Tier_1_Elite_Reliable,PERFECT_MATCH
+Bowling,4722,Rashid Khan,3,3,0,3,3,0,0.0755,0.032,0.821,Tier_1_Elite_Reliable,PERFECT_MATCH
+Bowling,6256,Varun Chakravarthy,4,4,0,4,4,0,0.0743,0.0225,0.7474,Tier_1_Elite_Reliable,PERFECT_MATCH
+Bowling,3644,Kuldeep Yadav,5,5,0,5,5,0,0.0625,0.012,0.7599,Tier_1_Elite_Reliable,PERFECT_MATCH
+Bowling,7920,Nathan Ellis,6,6,0,10,10,0,0.0562,-0.0069,0.6256,Tier_1_Elite_Reliable,PERFECT_MATCH
+Bowling,8661,Matheesha Pathirana,7,7,0,8,8,0,0.0559,-0.002,0.6848,Tier_1_Elite_Reliable,PERFECT_MATCH
+Bowling,2490,Mohammad Nawaz,8,8,0,15,15,0,0.0544,-0.0123,0.581,Tier_1_Elite_Reliable,PERFECT_MATCH
+Bowling,360,Bhuvneshwar Kumar,9,9,0,6,6,0,0.054,0.0048,0.7726,Tier_1_Elite_Reliable,PERFECT_MATCH
+Bowling,4900,Wanindu Hasaranga,10,10,0,7,7,0,0.0528,-0.0016,0.7212,Tier_1_Elite_Reliable,PERFECT_MATCH
+Bowling,33969,Tinotenda Maposa,180,180,0,183,183,0,-0.0723,-0.1644,0.2017,Tier_4_Replacement_Level,PERFECT_MATCH
+Bowling,20005,Arshad Khan,181,181,0,181,181,0,-0.0724,-0.1546,0.3641,Tier_4_Replacement_Level,PERFECT_MATCH
+Bowling,3174,Matt Henry,182,182,0,180,180,0,-0.0767,-0.1505,0.4867,Tier_4_Replacement_Level,PERFECT_MATCH
+Bowling,3605,Aiden Markram,183,183,0,182,182,0,-0.0771,-0.1607,0.3427,Tier_4_Replacement_Level,PERFECT_MATCH
+Bowling,7472,Shahbaz Ahmed,184,184,0,184,184,0,-0.0921,-0.1676,0.4626,Tier_4_Replacement_Level,PERFECT_MATCH

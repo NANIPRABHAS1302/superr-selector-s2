@@ -1,0 +1,11 @@
+role,specification_name,min_high_pressure_balls,min_matches,total_player_population,eligible_player_count,excluded_player_count,eligible_pct,mean_total_deliveries,median_total_deliveries,iqr_total_deliveries,average_posterior_se,average_reliability_R,dual_format_players,ipl_only_players,t20i_only_players,recommendation_status
+Batting,Spec_1_Lenient,30,5,824,309,515,37.5,484.0,230.0,600.0,0.0433,0.2925,143,48,118,ALTERNATIVE
+Batting,Spec_2_Moderate_Primary,60,5,824,202,622,24.5,591.5,355.0,704.8,0.0417,0.3408,103,34,65,RECOMMENDED_PRIMARY
+Batting,Spec_3_Strict,100,8,824,124,700,15.0,669.5,521.0,677.8,0.0406,0.3768,74,14,36,ALTERNATIVE
+Batting,Spec_4_Very_Lenient,20,3,824,377,447,45.8,427.0,163.0,518.0,0.0443,0.2625,153,60,164,ALTERNATIVE
+Batting,Spec_5_Elite_Volume,150,10,824,75,749,9.1,808.1,683.0,611.0,0.0383,0.4471,49,10,16,ALTERNATIVE
+Bowling,Spec_1_Lenient,30,5,596,256,340,43.0,668.3,483.0,641.2,0.0392,0.4247,117,48,91,ALTERNATIVE
+Bowling,Spec_2_Moderate_Primary,60,5,596,184,412,30.9,846.3,678.5,697.5,0.0366,0.4994,102,33,49,RECOMMENDED_PRIMARY
+Bowling,Spec_3_Strict,100,8,596,120,476,20.1,1088.7,925.5,656.0,0.0336,0.581,76,21,23,ALTERNATIVE
+Bowling,Spec_4_Very_Lenient,20,3,596,306,290,51.3,581.8,402.5,653.2,0.0407,0.3824,125,55,126,ALTERNATIVE
+Bowling,Spec_5_Elite_Volume,150,10,596,75,521,12.6,1337.9,1214.0,768.0,0.0311,0.6403,57,7,11,ALTERNATIVE

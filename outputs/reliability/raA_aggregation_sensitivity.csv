@@ -1,0 +1,3 @@
+role,qualified_players,pearson_r_MetricA_vs_MetricB,spearman_rho_MetricA_vs_MetricB,pearson_r_MetricA_vs_MetricC,spearman_rho_MetricA_vs_MetricC,pearson_r_MetricB_vs_MetricC,spearman_rho_MetricB_vs_MetricC,correlation_MetricA_with_MeanPressure,correlation_MetricB_with_MeanPressure
+Batting,525,0.9665,0.9926,0.9551,0.9721,0.9865,0.9787,-0.1788,-0.1055
+Bowling,485,0.9881,0.9981,0.9569,0.9576,0.959,0.9576,-0.1787,-0.132

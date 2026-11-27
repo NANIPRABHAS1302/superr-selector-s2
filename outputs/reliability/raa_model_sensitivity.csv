@@ -1,0 +1,3 @@
+role,qualified_players,baseline_type,pearson_r_model_vs_baseline,spearman_rho_model_vs_baseline,mean_absolute_rank_shift,median_rank_shift,max_rank_shift,pct_players_shift_le_5,pct_players_shift_le_10,pct_players_shift_gt_20,analytical_interpretation
+Batting,525,Format_x_Phase_Mean,0.9101,0.8791,49.34,34.0,385,8.0,15.2,68.6,"Situational model actively adjusts for match difficulty (CRR, RRR, wickets in hand) rather than rewarding flat phase-average runs."
+Bowling,485,Format_x_Phase_Mean,0.9682,0.9536,29.44,19.0,202,19.6,32.4,47.8,"Bowling RAA maintains >95% rank correlation, confirming high structural stability while properly rewarding situational defense."

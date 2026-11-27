@@ -1,0 +1,3 @@
+role,total_players,dual_format_players_count,dual_format_pct,ipl_only_players_count,ipl_only_pct,t20i_only_players_count,t20i_only_pct,dual_format_established_sample_count,primary_qualified_dual_format,primary_qualified_ipl_only,primary_qualified_t20i_only
+Batting,824,182,22.1,159,19.3,483,58.6,108,103,34,65
+Bowling,596,143,24.0,117,19.6,336,56.4,119,102,33,49
