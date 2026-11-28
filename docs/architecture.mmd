@@ -1,24 +1,32 @@
 flowchart LR
-  raw_data[("Raw IPL/T20I Ball Data (237k)")]
-  clean_val["Cleaning & Validation (193,988)"]
-  bayes_model["Bayesian Pressure Model"]
-  shrinkage{"Empirical Bayes Shrinkage"}
-  pressure_idx[("Continuous Pressure Index")]
-  dashboard[("Streamlit Ranking Dashboard")]
-  raw_data -->|237,170 rows| clean_val
-  clean_val -->|193,988 valid| bayes_model
-  bayes_model -->|priors| shrinkage
-  shrinkage -->|posterior| pressure_idx
-  pressure_idx -->|rankings| dashboard
+  subgraph ingestion["Ball-by-Ball Ingestion"]
+    delivery_corpus[("Cricket Delivery Corpus<br/>[Parquet · CSV · Pandas]<br/>193,988 IPL & T20I deliveries")]
+    feature_store["Pressure-Impact Feature Store<br/>[NumPy · Matchup Engine]<br/>Phase · Leverage · Matchups"]
+  end
+  subgraph bayesian["Bayesian Engine"]
+    bayesian_scorer{"Bayesian Hierarchical Scorer<br/>[Empirical Bayes · SciPy]<br/>Posterior impact & uncertainty"}
+  end
+  subgraph strategy["Auction Strategy & Audit"]
+    auction_optimizer["IPL 2027 Auction Optimizer<br/>[LP / Squad Constraints]<br/>Rajasthan Royals squad rules"]
+    audit_suite["Automated Audit Suite<br/>[pytest · 16 Suites]<br/>115 passing pytest tests"]
+  end
+  subgraph ui["Interactive UI"]
+    streamlit_ui[("Streamlit Interactive Dashboard<br/>[Streamlit · Plotly]<br/>Player shortlists & valuation")]
+  end
+  delivery_corpus -->|"Parquet/CSV"| feature_store
+  feature_store -->|"Feature Matrix"| bayesian_scorer
+  bayesian_scorer -->|"Posterior Draws"| auction_optimizer
+  auction_optimizer -.->|"Audit Gate"| audit_suite
+  auction_optimizer -->|"Shortlist JSON"| streamlit_ui
+  classDef data fill:#3B1F06,stroke:#F59E0B,color:#F8FAFC;
+  classDef process fill:#13203A,stroke:#38BDF8,color:#F8FAFC;
+  classDef decision fill:#1E1B4B,stroke:#818CF8,color:#F8FAFC;
+  classDef error fill:#3F0A0A,stroke:#FF2A2A,color:#F8FAFC;
+  classDef output fill:#042F2E,stroke:#10B981,color:#F8FAFC;
   classDef start fill:#064E3B,stroke:#10B981,color:#F8FAFC;
-  classDef process fill:#172554,stroke:#3B82F6,color:#F8FAFC;
-  classDef decision fill:#1E1B4B,stroke:#6366F1,color:#F8FAFC;
-  classDef data fill:#451A03,stroke:#F59E0B,color:#F8FAFC;
-  classDef error fill:#450A0A,stroke:#EF4444,color:#F8FAFC;
-  classDef output fill:#042F2E,stroke:#14B8A6,color:#F8FAFC;
-  class raw_data data;
-  class clean_val process;
-  class bayes_model process;
-  class shrinkage decision;
-  class pressure_idx data;
-  class dashboard output;
+  class delivery_corpus data;
+  class feature_store process;
+  class bayesian_scorer decision;
+  class auction_optimizer process;
+  class audit_suite error;
+  class streamlit_ui output;

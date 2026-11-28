@@ -1,103 +1,174 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1305" height="348" viewBox="0 0 1305 348" role="img" aria-label="SupeRR Selector Season 2 — Bayesian Cricket Analytics">
-  <style>
-    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }
-    .title { font: 700 16px 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #f8fafc; }
-    .sub { font: 500 11.5px 'Fira Code', ui-monospace, monospace; fill: #94a3b8; }
-    .nlbl { font: 700 11.5px 'Inter', -apple-system, sans-serif; fill: #f8fafc; text-anchor: middle; }
-    .ntech { font: 500 9.5px 'Fira Code', ui-monospace, monospace; fill: #cbd5e1; text-anchor: middle; }
-    .elbl { font: 500 10px 'Fira Code', ui-monospace, monospace; fill: #94a3b8; text-anchor: middle; }
-    .flow { animation: dash 1.5s linear infinite; }
-    .nshape { animation: glow 4.5s ease-in-out infinite; }
-    @keyframes dash { from { stroke-dashoffset: 28; } to { stroke-dashoffset: 0; } }
-    @keyframes glow { 0%, 100% { filter: drop-shadow(0 0 0px rgba(239,68,68,0)); } 50% { filter: drop-shadow(0 0 8px rgba(239,68,68,0.55)); } }
-    @media (prefers-reduced-motion: reduce) { .flow, .nshape { animation: none; } }
-  </style>
+<svg xmlns="http://www.w3.org/2000/svg" width="1112" height="402" viewBox="0 0 1112 402" role="img" aria-labelledby="advArchTitle advArchDesc">
+  <title id="advArchTitle">SupeRR Selector Season 2 — Bayesian Cricket Analytics Architecture</title>
+  <desc id="advArchDesc">193,988 IPL &amp; Men's T20I Deliveries · Bayesian Hierarchical Posterior Engine · IPL 2027 Auction Optimizer · 115 Pytest Tests</desc>
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#64748B"/>
-    </marker>
-    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#DC2626"/>
-      <stop offset="50%" stop-color="#EF4444"/>
-      <stop offset="100%" stop-color="#38BDF8"/>
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF2A2A"/>
+      <stop offset="45%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
     </linearGradient>
+    <marker id="arrowData" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowAlert" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#FF2A2A"/>
+    </marker>
+    <marker id="arrowOutput" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#10B981"/>
+    </marker>
+    <style>
+      .title { font: 800 17px 'Segoe UI', system-ui, -apple-system, sans-serif; fill: #F8FAFC; letter-spacing: 0.4px; }
+      .sub { font: 500 11.5px 'Fira Code', 'Consolas', monospace; fill: #94A3B8; }
+      .lane-title { font: 700 10px 'Fira Code', 'Consolas', monospace; fill: #E2E8F0; letter-spacing: 0.9px; }
+      .node-title { font: 700 11.5px 'Segoe UI', system-ui, sans-serif; fill: #F8FAFC; text-anchor: middle; }
+      .node-tech { font: 700 9.5px 'Fira Code', 'Consolas', monospace; fill: #E2E8F0; text-anchor: middle; }
+      .node-metric { font: 500 9.5px 'Fira Code', 'Consolas', monospace; fill: #94A3B8; text-anchor: middle; }
+      .edge-pill { font: 700 9px 'Fira Code', 'Consolas', monospace; text-anchor: middle; }
+      .legend { font: 600 10px 'Fira Code', 'Consolas', monospace; fill: #94A3B8; }
+      .edge-flow { animation: flowDash 1.4s linear infinite; }
+      .node-card { animation: cardPulse 4.6s ease-in-out infinite; }
+      @keyframes flowDash { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
+      @keyframes cardPulse { 0%, 100% { stroke-opacity: 0.72; } 50% { stroke-opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .edge-flow, .node-card { animation: none; } }
+    </style>
   </defs>
-  <rect x="1" y="1" width="1303" height="346" rx="14" class="bg"/>
-  <rect x="1" y="1" width="1303" height="4" rx="2" fill="url(#accentBar)"/>
-  <text x="24" y="32" class="title">SupeRR Selector Season 2 — Bayesian Cricket Analytics</text>
-  <text x="24" y="50" class="sub">237,170 raw records -&gt; 193,988 validated IPL &amp; T20I deliveries across 819 matches</text>
+
+  <rect x="1" y="1" width="1110" height="400" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1110" height="4" rx="2" fill="url(#topBar)"/>
+
+  <!-- Header -->
+  <text x="24" y="33" class="title">SupeRR Selector Season 2 — Bayesian Cricket Analytics Architecture</text>
+  <text x="24" y="53" class="sub">193,988 IPL &amp; Men's T20I Deliveries · Bayesian Hierarchical Posterior Engine · IPL 2027 Auction Optimizer · 115 Pytest Tests</text>
+
+  <!-- Swimlanes, Nodes, Animated Edges -->
   
     <g>
-      <path d="M 195 186 L 250 186" fill="none" stroke="#30363D" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrow)"/>
-      <path id="edge-0" class="flow" d="M 195 186 L 250 186" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="7 7" stroke-linecap="round"/>
-      <circle r="3.6" fill="#38BDF8">
-        <animateMotion dur="2.20s" begin="0.00s" repeatCount="indefinite" path="M 195 186 L 250 186"/>
-      </circle>
-      <text x="222.5" y="178" class="elbl">237,170 rows</text>
+      <rect x="24" y="74" width="248" height="284" rx="12" fill="#161B22" fill-opacity="0.72" stroke="#30363D" stroke-width="1.1" stroke-dasharray="5 4"/>
+      <rect x="34" y="83" width="228" height="24" rx="6" fill="#0D1117" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1"/>
+      <circle cx="46" cy="95" r="3.5" fill="#38BDF8"/>
+      <text x="56" y="99" class="lane-title">BALL-BY-BALL INGESTION</text>
     </g>
     <g>
-      <path d="M 410 186 L 465 186" fill="none" stroke="#30363D" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrow)"/>
-      <path id="edge-1" class="flow" d="M 410 186 L 465 186" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="7 7" stroke-linecap="round"/>
-      <circle r="3.6" fill="#38BDF8">
-        <animateMotion dur="2.55s" begin="0.25s" repeatCount="indefinite" path="M 410 186 L 465 186"/>
-      </circle>
-      <text x="437.5" y="178" class="elbl">193,988 valid</text>
+      <rect x="296" y="74" width="248" height="284" rx="12" fill="#161B22" fill-opacity="0.72" stroke="#30363D" stroke-width="1.1" stroke-dasharray="5 4"/>
+      <rect x="306" y="83" width="228" height="24" rx="6" fill="#0D1117" stroke="#818CF8" stroke-opacity="0.5" stroke-width="1"/>
+      <circle cx="318" cy="95" r="3.5" fill="#818CF8"/>
+      <text x="328" y="99" class="lane-title">BAYESIAN ENGINE</text>
     </g>
     <g>
-      <path d="M 625 186 L 694 186" fill="none" stroke="#30363D" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrow)"/>
-      <path id="edge-2" class="flow" d="M 625 186 L 694 186" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="7 7" stroke-linecap="round"/>
-      <circle r="3.6" fill="#38BDF8">
-        <animateMotion dur="2.90s" begin="0.50s" repeatCount="indefinite" path="M 625 186 L 694 186"/>
-      </circle>
-      <text x="659.5" y="178" class="elbl">priors</text>
+      <rect x="568" y="74" width="248" height="284" rx="12" fill="#161B22" fill-opacity="0.72" stroke="#30363D" stroke-width="1.1" stroke-dasharray="5 4"/>
+      <rect x="578" y="83" width="228" height="24" rx="6" fill="#0D1117" stroke="#F59E0B" stroke-opacity="0.5" stroke-width="1"/>
+      <circle cx="590" cy="95" r="3.5" fill="#F59E0B"/>
+      <text x="600" y="99" class="lane-title">AUCTION STRATEGY &amp; AUDIT</text>
     </g>
     <g>
-      <path d="M 826 186 L 895 186" fill="none" stroke="#30363D" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrow)"/>
-      <path id="edge-3" class="flow" d="M 826 186 L 895 186" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="7 7" stroke-linecap="round"/>
-      <circle r="3.6" fill="#38BDF8">
-        <animateMotion dur="2.20s" begin="0.75s" repeatCount="indefinite" path="M 826 186 L 895 186"/>
-      </circle>
-      <text x="860.5" y="178" class="elbl">posterior</text>
-    </g>
-    <g>
-      <path d="M 1055 186 L 1110 186" fill="none" stroke="#30363D" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrow)"/>
-      <path id="edge-4" class="flow" d="M 1055 186 L 1110 186" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="7 7" stroke-linecap="round"/>
-      <circle r="3.6" fill="#38BDF8">
-        <animateMotion dur="2.55s" begin="1.00s" repeatCount="indefinite" path="M 1055 186 L 1110 186"/>
-      </circle>
-      <text x="1082.5" y="178" class="elbl">rankings</text>
+      <rect x="840" y="74" width="248" height="284" rx="12" fill="#161B22" fill-opacity="0.72" stroke="#30363D" stroke-width="1.1" stroke-dasharray="5 4"/>
+      <rect x="850" y="83" width="228" height="24" rx="6" fill="#0D1117" stroke="#10B981" stroke-opacity="0.5" stroke-width="1"/>
+      <circle cx="862" cy="95" r="3.5" fill="#10B981"/>
+      <text x="872" y="99" class="lane-title">INTERACTIVE UI</text>
     </g>
   
     <g>
-      <rect x="35" y="158" width="160" height="56" rx="22" fill="#451A03" stroke="#F59E0B" stroke-width="2" class="nshape" style="animation-delay:0.00s"/>
-      <text x="115" y="180" class="nlbl"><tspan x="115" dy="0">Raw IPL/T20I Ball</tspan><tspan x="115" dy="13">Data (237k)</tspan></text>
-      <text x="115" y="206" class="ntech">Python · Pandas</text>
+      <path d="M 148 222 L 148 248" fill="none" stroke="#263041" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrowData)"/>
+      <path class="edge-flow" d="M 148 222 L 148 248" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="6 6" stroke-linecap="round"/>
+      <circle r="4" fill="#38BDF8" opacity="0.95">
+        <animateMotion dur="2.10s" begin="0.00s" repeatCount="indefinite" path="M 148 222 L 148 248"/>
+      </circle>
+      <rect x="105.8" y="225.0" width="84.4" height="17" rx="8.5" fill="#0D1117" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="148.0" y="237.0" class="edge-pill" fill="#38BDF8">Parquet/CSV</text>
     </g>
     <g>
-      <rect x="250" y="158" width="160" height="56" rx="10" fill="#172554" stroke="#3B82F6" stroke-width="2" class="nshape" style="animation-delay:0.55s"/>
-      <text x="330" y="180" class="nlbl"><tspan x="330" dy="0">Cleaning &amp; Validation</tspan><tspan x="330" dy="13">(193,988)</tspan></text>
-      <text x="330" y="206" class="ntech">Pandas · NumPy</text>
+      <path d="M 256 292 C 281.2 292, 286.8 235, 312 235" fill="none" stroke="#263041" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrowData)"/>
+      <path class="edge-flow" d="M 256 292 C 281.2 292, 286.8 235, 312 235" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="6 6" stroke-linecap="round"/>
+      <circle r="4" fill="#38BDF8" opacity="0.95">
+        <animateMotion dur="2.45s" begin="0.28s" repeatCount="indefinite" path="M 256 292 C 281.2 292, 286.8 235, 312 235"/>
+      </circle>
+      <rect x="232.2" y="245.5" width="103.6" height="17" rx="8.5" fill="#0D1117" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="284.0" y="257.5" class="edge-pill" fill="#38BDF8">Feature Matrix</text>
     </g>
     <g>
-      <rect x="465" y="158" width="160" height="56" rx="10" fill="#172554" stroke="#3B82F6" stroke-width="2" class="nshape" style="animation-delay:1.10s"/>
-      <text x="545" y="180" class="nlbl"><tspan x="545" dy="0">Bayesian Pressure</tspan><tspan x="545" dy="13">Model</tspan></text>
-      <text x="545" y="206" class="ntech">SciPy · Scikit-learn</text>
+      <path d="M 528 235 C 553.2 235, 558.8 178, 584 178" fill="none" stroke="#263041" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrowData)"/>
+      <path class="edge-flow" d="M 528 235 C 553.2 235, 558.8 178, 584 178" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="6 6" stroke-linecap="round"/>
+      <circle r="4" fill="#38BDF8" opacity="0.95">
+        <animateMotion dur="2.80s" begin="0.56s" repeatCount="indefinite" path="M 528 235 C 553.2 235, 558.8 178, 584 178"/>
+      </circle>
+      <rect x="501.0" y="188.5" width="110.0" height="17" rx="8.5" fill="#0D1117" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="556.0" y="200.5" class="edge-pill" fill="#38BDF8">Posterior Draws</text>
     </g>
     <g>
-      <polygon points="760,152 826,186 760,220 694,186" fill="#1E1B4B" stroke="#6366F1" stroke-width="2" class="nshape" style="animation-delay:1.65s"/>
-      <text x="760" y="180" class="nlbl"><tspan x="760" dy="0">Empirical</tspan><tspan x="760" dy="13">Bayes</tspan></text>
-      <text x="760" y="206" class="ntech">Empirical Bayes</text>
+      <path d="M 692 222 L 692 248" fill="none" stroke="#263041" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrowAlert)"/>
+      <path class="edge-flow" d="M 692 222 L 692 248" fill="none" stroke="#FF2A2A" stroke-width="2" stroke-dasharray="6 6" stroke-linecap="round"/>
+      <circle r="4" fill="#FF2A2A" opacity="0.95">
+        <animateMotion dur="2.10s" begin="0.84s" repeatCount="indefinite" path="M 692 222 L 692 248"/>
+      </circle>
+      <rect x="653.0" y="225.0" width="78.0" height="17" rx="8.5" fill="#0D1117" stroke="#FF2A2A" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="692.0" y="237.0" class="edge-pill" fill="#FF2A2A">Audit Gate</text>
     </g>
     <g>
-      <rect x="895" y="158" width="160" height="56" rx="22" fill="#451A03" stroke="#F59E0B" stroke-width="2" class="nshape" style="animation-delay:2.20s"/>
-      <text x="975" y="180" class="nlbl"><tspan x="975" dy="0">Continuous Pressure</tspan><tspan x="975" dy="13">Index</tspan></text>
-      <text x="975" y="206" class="ntech">NumPy · Stats</text>
+      <path d="M 800 178 C 825.2 178, 830.8 235, 856 235" fill="none" stroke="#263041" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrowOutput)"/>
+      <path class="edge-flow" d="M 800 178 C 825.2 178, 830.8 235, 856 235" fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="6 6" stroke-linecap="round"/>
+      <circle r="4" fill="#10B981" opacity="0.95">
+        <animateMotion dur="2.45s" begin="1.12s" repeatCount="indefinite" path="M 800 178 C 825.2 178, 830.8 235, 856 235"/>
+      </circle>
+      <rect x="776.2" y="188.5" width="103.6" height="17" rx="8.5" fill="#0D1117" stroke="#10B981" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="828.0" y="200.5" class="edge-pill" fill="#10B981">Shortlist JSON</text>
+    </g>
+  
+    <g>
+      <rect x="40" y="134" width="216" height="88" rx="11" fill="#3B1F06" stroke="#F59E0B" stroke-width="1.7" class="node-card" style="animation-delay:0.00s"/>
+      <rect x="41" y="135" width="214" height="3" rx="1.5" fill="#F59E0B" opacity="0.85"/>
+      <text x="148" y="160" class="node-title"><tspan x="148" dy="0">Cricket Delivery Corpus</tspan></text>
+      <rect x="70.7" y="178" width="154.6" height="18" rx="9" fill="#0D1117" stroke="#F59E0B" stroke-opacity="0.65" stroke-width="1"/>
+      <text x="148" y="190.5" class="node-tech">Parquet · CSV · Pandas</text>
+      <text x="148" y="211" class="node-metric">193,988 IPL &amp; T20I deliveries</text>
     </g>
     <g>
-      <rect x="1110" y="158" width="160" height="56" rx="22" fill="#042F2E" stroke="#14B8A6" stroke-width="2" class="nshape" style="animation-delay:2.75s"/>
-      <text x="1190" y="180" class="nlbl"><tspan x="1190" dy="0">Streamlit Ranking</tspan><tspan x="1190" dy="13">Dashboard</tspan></text>
-      <text x="1190" y="206" class="ntech">Streamlit · Plotly</text>
+      <rect x="40" y="248" width="216" height="88" rx="11" fill="#13203A" stroke="#38BDF8" stroke-width="1.7" class="node-card" style="animation-delay:0.45s"/>
+      <rect x="41" y="249" width="214" height="3" rx="1.5" fill="#38BDF8" opacity="0.85"/>
+      <text x="148" y="269" class="node-title"><tspan x="148" dy="0">Pressure-Impact Feature</tspan><tspan x="148" dy="13.5">Store</tspan></text>
+      <rect x="70.7" y="292" width="154.6" height="18" rx="9" fill="#0D1117" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1"/>
+      <text x="148" y="304.5" class="node-tech">NumPy · Matchup Engine</text>
+      <text x="148" y="325" class="node-metric">Phase · Leverage · Matchups</text>
     </g>
-  <text x="24" y="334" class="sub">Generated from architecture.json · Pure CSS/SMIL SVG (GitHub README compatible)</text>
+    <g>
+      <rect x="312" y="191" width="216" height="88" rx="11" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.7" class="node-card" style="animation-delay:0.90s"/>
+      <rect x="313" y="192" width="214" height="3" rx="1.5" fill="#818CF8" opacity="0.85"/>
+      <text x="420" y="212" class="node-title"><tspan x="420" dy="0">Bayesian Hierarchical</tspan><tspan x="420" dy="13.5">Scorer</tspan></text>
+      <rect x="339.6" y="235" width="160.9" height="18" rx="9" fill="#0D1117" stroke="#818CF8" stroke-opacity="0.65" stroke-width="1"/>
+      <text x="420" y="247.5" class="node-tech">Empirical Bayes · SciPy</text>
+      <text x="420" y="268" class="node-metric">Posterior impact &amp; uncertainty</text>
+    </g>
+    <g>
+      <rect x="584" y="134" width="216" height="88" rx="11" fill="#13203A" stroke="#38BDF8" stroke-width="1.7" class="node-card" style="animation-delay:1.35s"/>
+      <rect x="585" y="135" width="214" height="3" rx="1.5" fill="#38BDF8" opacity="0.85"/>
+      <text x="692" y="155" class="node-title"><tspan x="692" dy="0">IPL 2027 Auction</tspan><tspan x="692" dy="13.5">Optimizer</tspan></text>
+      <rect x="614.7" y="178" width="154.6" height="18" rx="9" fill="#0D1117" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1"/>
+      <text x="692" y="190.5" class="node-tech">LP / Squad Constraints</text>
+      <text x="692" y="211" class="node-metric">Rajasthan Royals squad rules</text>
+    </g>
+    <g>
+      <rect x="584" y="248" width="216" height="88" rx="11" fill="#3F0A0A" stroke="#FF2A2A" stroke-width="1.7" class="node-card" style="animation-delay:1.80s"/>
+      <rect x="585" y="249" width="214" height="3" rx="1.5" fill="#FF2A2A" opacity="0.85"/>
+      <text x="692" y="274" class="node-title"><tspan x="692" dy="0">Automated Audit Suite</tspan></text>
+      <rect x="627.3" y="292" width="129.4" height="18" rx="9" fill="#0D1117" stroke="#FF2A2A" stroke-opacity="0.65" stroke-width="1"/>
+      <text x="692" y="304.5" class="node-tech">pytest · 16 Suites</text>
+      <text x="692" y="325" class="node-metric">115 passing pytest tests</text>
+    </g>
+    <g>
+      <rect x="856" y="191" width="216" height="88" rx="11" fill="#042F2E" stroke="#10B981" stroke-width="1.7" class="node-card" style="animation-delay:2.25s"/>
+      <rect x="857" y="192" width="214" height="3" rx="1.5" fill="#10B981" opacity="0.85"/>
+      <text x="964" y="212" class="node-title"><tspan x="964" dy="0">Streamlit Interactive</tspan><tspan x="964" dy="13.5">Dashboard</tspan></text>
+      <rect x="899.3" y="235" width="129.4" height="18" rx="9" fill="#0D1117" stroke="#10B981" stroke-opacity="0.65" stroke-width="1"/>
+      <text x="964" y="247.5" class="node-tech">Streamlit · Plotly</text>
+      <text x="964" y="268" class="node-metric">Player shortlists &amp; valuation</text>
+    </g>
+
+  <!-- Legend Footer -->
+  <circle cx="28" cy="382" r="4" fill="#38BDF8"/>
+  <text x="38" y="386" class="legend">Data Flow</text>
+  <circle cx="122" cy="382" r="4" fill="#FF2A2A"/>
+  <text x="132" y="386" class="legend">Risk / Alert Branch</text>
+  <circle cx="272" cy="382" r="4" fill="#10B981"/>
+  <text x="282" y="386" class="legend">Verified Output</text>
+  <text x="1088" y="386" text-anchor="end" class="legend">Pure CSS/SMIL SVG · Auto-generated from architecture.json</text>
 </svg>

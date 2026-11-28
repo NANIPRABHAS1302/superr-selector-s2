@@ -1,20 +1,98 @@
 {
   "id": "superr-selector-s2",
-  "title": "SupeRR Selector Season 2 — Bayesian Cricket Analytics",
-  "subtitle": "237,170 raw records -> 193,988 validated IPL & T20I deliveries across 819 matches",
+  "title": "SupeRR Selector Season 2 — Bayesian Cricket Analytics Architecture",
+  "subtitle": "193,988 IPL & Men's T20I Deliveries · Bayesian Hierarchical Posterior Engine · IPL 2027 Auction Optimizer · 115 Pytest Tests",
+  "lanes": [
+    { "id": "ingestion", "title": "Ball-by-Ball Ingestion", "accent": "#38BDF8" },
+    { "id": "bayesian", "title": "Bayesian Engine", "accent": "#818CF8" },
+    { "id": "strategy", "title": "Auction Strategy & Audit", "accent": "#F59E0B" },
+    { "id": "ui", "title": "Interactive UI", "accent": "#10B981" }
+  ],
   "nodes": [
-    { "id": "raw_data", "label": "Raw IPL/T20I Ball Data (237k)", "type": "data", "layer": 0, "description": "Ingests 237,170 raw ball-by-ball IPL & Men's T20I delivery records across 883 matches.", "tech": "Python · Pandas", "module": "data_ingest.py" },
-    { "id": "clean_val", "label": "Cleaning & Validation (193,988)", "type": "process", "layer": 1, "description": "Deduplicates, normalizes match phases, and validates 193,988 deliveries across 819 matches.", "tech": "Pandas · NumPy", "module": "validator.py" },
-    { "id": "bayes_model", "label": "Bayesian Pressure Model", "type": "process", "layer": 2, "description": "Computes situational match leverage, required run-rate tension, and wicket pressure states.", "tech": "SciPy · Scikit-learn", "module": "pressure_model.py" },
-    { "id": "shrinkage", "label": "Empirical Bayes Shrinkage", "type": "decision", "layer": 3, "description": "Stabilizes small-sample player metrics toward phase priors for uncertainty-aware ratings.", "tech": "Empirical Bayes", "module": "shrinkage.py" },
-    { "id": "pressure_idx", "label": "Continuous Pressure Index", "type": "data", "layer": 4, "description": "Produces continuous ball-by-ball Pressure Index and clutch reliability scores.", "tech": "NumPy · Stats", "module": "pressure_index.py" },
-    { "id": "dashboard", "label": "Streamlit Ranking Dashboard", "type": "output", "layer": 5, "description": "Interactive Plotly & Streamlit explorer ranking high-leverage batters and bowlers.", "tech": "Streamlit · Plotly", "module": "app.py" }
+    {
+      "id": "delivery_corpus",
+      "lane": "ingestion",
+      "layer": 0,
+      "type": "data",
+      "label": "Cricket Delivery Corpus",
+      "tech": "Parquet · CSV · Pandas",
+      "metric": "193,988 IPL & T20I deliveries",
+      "module": "data_ingest.py",
+      "description": "Canonical ball-by-ball corpus covering 193,988 validated IPL and Men's T20I deliveries across 819 matches.",
+      "io": "Raw Cricsheet JSON/CSV -> Validated Parquet/CSV corpus",
+      "fallback": "Drops malformed deliveries and flags schema anomalies before feature extraction"
+    },
+    {
+      "id": "feature_store",
+      "lane": "ingestion",
+      "layer": 0,
+      "type": "process",
+      "label": "Pressure-Impact Feature Store",
+      "tech": "NumPy · Matchup Engine",
+      "metric": "Phase · Leverage · Matchups",
+      "module": "feature_store.py",
+      "description": "Computes continuous match-phase tension, wicket leverage, required run-rate pressure, and batter-vs-bowler matchup splits.",
+      "io": "Parquet/CSV corpus -> Pressure-Impact Feature Matrix",
+      "fallback": "Imputes sparse matchup cells with phase-level league baselines"
+    },
+    {
+      "id": "bayesian_scorer",
+      "lane": "bayesian",
+      "layer": 1,
+      "type": "decision",
+      "label": "Bayesian Hierarchical Scorer",
+      "tech": "Empirical Bayes · SciPy",
+      "metric": "Posterior impact & uncertainty",
+      "module": "bayesian_scorer.py",
+      "description": "Applies hierarchical empirical Bayes shrinkage to estimate posterior player impact distributions and credible intervals.",
+      "io": "Feature Matrix -> Posterior Draws & uncertainty bands",
+      "fallback": "Shrinks low-sample players smoothly toward role/phase priors"
+    },
+    {
+      "id": "auction_optimizer",
+      "lane": "strategy",
+      "layer": 2,
+      "type": "process",
+      "label": "IPL 2027 Auction Optimizer",
+      "tech": "LP / Squad Constraints",
+      "metric": "Rajasthan Royals squad rules",
+      "module": "auction_optimizer.py",
+      "description": "Optimizes Rajasthan Royals IPL 2027 auction shortlists under purse, overseas slot, and tactical role constraints.",
+      "io": "Posterior Draws -> Ranked Shortlist JSON",
+      "fallback": "Relaxes secondary role weights if strict budget constraint is infeasible"
+    },
+    {
+      "id": "audit_suite",
+      "lane": "strategy",
+      "layer": 2,
+      "type": "error",
+      "label": "Automated Audit Suite",
+      "tech": "pytest · 16 Suites",
+      "metric": "115 passing pytest tests",
+      "module": "tests/",
+      "description": "Verifies data integrity, posterior calibration, purse invariants, and regression bounds across 115 pytest checks in 16 suites.",
+      "io": "Pipeline artifacts -> Pass/Fail Audit Gate",
+      "fallback": "Blocks shortlist publication if any invariant or schema assertion fails"
+    },
+    {
+      "id": "streamlit_ui",
+      "lane": "ui",
+      "layer": 3,
+      "type": "output",
+      "label": "Streamlit Interactive Dashboard",
+      "tech": "Streamlit · Plotly",
+      "metric": "Player shortlists & valuation",
+      "module": "app.py",
+      "description": "Interactive analytics dashboard presenting clutch pressure rankings, posterior uncertainty intervals, and auction valuation tiers.",
+      "io": "Shortlist JSON -> Interactive Plotly views",
+      "fallback": "Loads cached precomputed Parquet snapshots when offline"
+    }
   ],
   "edges": [
-    { "from": "raw_data", "to": "clean_val", "label": "237,170 rows" },
-    { "from": "clean_val", "to": "bayes_model", "label": "193,988 valid" },
-    { "from": "bayes_model", "to": "shrinkage", "label": "priors" },
-    { "from": "shrinkage", "to": "pressure_idx", "label": "posterior" },
-    { "from": "pressure_idx", "to": "dashboard", "label": "rankings" }
+    { "from": "delivery_corpus", "to": "feature_store", "label": "Parquet/CSV", "kind": "data" },
+    { "from": "feature_store", "to": "bayesian_scorer", "label": "Feature Matrix", "kind": "data" },
+    { "from": "bayesian_scorer", "to": "auction_optimizer", "label": "Posterior Draws", "kind": "data" },
+    { "from": "auction_optimizer", "to": "audit_suite", "label": "Audit Gate", "kind": "alert" },
+    { "from": "auction_optimizer", "to": "streamlit_ui", "label": "Shortlist JSON", "kind": "output" }
   ]
 }

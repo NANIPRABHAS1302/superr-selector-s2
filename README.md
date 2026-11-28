@@ -269,7 +269,61 @@ Further reading: [docs/RESEARCH_INDEX.md](docs/RESEARCH_INDEX.md) · [docs/resea
 *B.Tech CSE (AI & ML)*  
 GitHub: [https://github.com/NANIPRABHAS1302](https://github.com/NANIPRABHAS1302)
 
+<!-- ARCHITECTURE:START -->
 ## System Architecture
 
-<p align="center"><img src="docs/architecture.svg" width="100%" alt="Animated architecture"/></p>
+<p align="center"><img src="docs/architecture.svg" width="100%" alt="Advanced System Architecture" /></p>
 
+<details>
+<summary>Developer Deep-Dive: Data Contracts &amp; Mermaid Spec</summary>
+
+### Component Data Contracts &amp; Failure Modes
+
+| Layer | Component | Input → Output | Failure / Fallback |
+|---|---|---|---|
+| Ball-by-Ball Ingestion | **Cricket Delivery Corpus** (`data_ingest.py`) | Raw Cricsheet JSON/CSV -> Validated Parquet/CSV corpus | Drops malformed deliveries and flags schema anomalies before feature extraction |
+| Ball-by-Ball Ingestion | **Pressure-Impact Feature Store** (`feature_store.py`) | Parquet/CSV corpus -> Pressure-Impact Feature Matrix | Imputes sparse matchup cells with phase-level league baselines |
+| Bayesian Engine | **Bayesian Hierarchical Scorer** (`bayesian_scorer.py`) | Feature Matrix -> Posterior Draws & uncertainty bands | Shrinks low-sample players smoothly toward role/phase priors |
+| Auction Strategy & Audit | **IPL 2027 Auction Optimizer** (`auction_optimizer.py`) | Posterior Draws -> Ranked Shortlist JSON | Relaxes secondary role weights if strict budget constraint is infeasible |
+| Auction Strategy & Audit | **Automated Audit Suite** (`tests/`) | Pipeline artifacts -> Pass/Fail Audit Gate | Blocks shortlist publication if any invariant or schema assertion fails |
+| Interactive UI | **Streamlit Interactive Dashboard** (`app.py`) | Shortlist JSON -> Interactive Plotly views | Loads cached precomputed Parquet snapshots when offline |
+
+### Mermaid Specification (`docs/architecture.mmd`)
+
+```mermaid
+flowchart LR
+  subgraph ingestion["Ball-by-Ball Ingestion"]
+    delivery_corpus[("Cricket Delivery Corpus<br/>[Parquet · CSV · Pandas]<br/>193,988 IPL & T20I deliveries")]
+    feature_store["Pressure-Impact Feature Store<br/>[NumPy · Matchup Engine]<br/>Phase · Leverage · Matchups"]
+  end
+  subgraph bayesian["Bayesian Engine"]
+    bayesian_scorer{"Bayesian Hierarchical Scorer<br/>[Empirical Bayes · SciPy]<br/>Posterior impact & uncertainty"}
+  end
+  subgraph strategy["Auction Strategy & Audit"]
+    auction_optimizer["IPL 2027 Auction Optimizer<br/>[LP / Squad Constraints]<br/>Rajasthan Royals squad rules"]
+    audit_suite["Automated Audit Suite<br/>[pytest · 16 Suites]<br/>115 passing pytest tests"]
+  end
+  subgraph ui["Interactive UI"]
+    streamlit_ui[("Streamlit Interactive Dashboard<br/>[Streamlit · Plotly]<br/>Player shortlists & valuation")]
+  end
+  delivery_corpus -->|"Parquet/CSV"| feature_store
+  feature_store -->|"Feature Matrix"| bayesian_scorer
+  bayesian_scorer -->|"Posterior Draws"| auction_optimizer
+  auction_optimizer -.->|"Audit Gate"| audit_suite
+  auction_optimizer -->|"Shortlist JSON"| streamlit_ui
+  classDef data fill:#3B1F06,stroke:#F59E0B,color:#F8FAFC;
+  classDef process fill:#13203A,stroke:#38BDF8,color:#F8FAFC;
+  classDef decision fill:#1E1B4B,stroke:#818CF8,color:#F8FAFC;
+  classDef error fill:#3F0A0A,stroke:#FF2A2A,color:#F8FAFC;
+  classDef output fill:#042F2E,stroke:#10B981,color:#F8FAFC;
+  classDef start fill:#064E3B,stroke:#10B981,color:#F8FAFC;
+  class delivery_corpus data;
+  class feature_store process;
+  class bayesian_scorer decision;
+  class auction_optimizer process;
+  class audit_suite error;
+  class streamlit_ui output;
+```
+
+</details>
+<!-- ARCHITECTURE:END -->
