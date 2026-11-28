@@ -1,0 +1,24 @@
+flowchart LR
+  raw_data[("Raw IPL/T20I Ball Data (237k)")]
+  clean_val["Cleaning & Validation (193,988)"]
+  bayes_model["Bayesian Pressure Model"]
+  shrinkage{"Empirical Bayes Shrinkage"}
+  pressure_idx[("Continuous Pressure Index")]
+  dashboard[("Streamlit Ranking Dashboard")]
+  raw_data -->|237,170 rows| clean_val
+  clean_val -->|193,988 valid| bayes_model
+  bayes_model -->|priors| shrinkage
+  shrinkage -->|posterior| pressure_idx
+  pressure_idx -->|rankings| dashboard
+  classDef start fill:#064E3B,stroke:#10B981,color:#F8FAFC;
+  classDef process fill:#172554,stroke:#3B82F6,color:#F8FAFC;
+  classDef decision fill:#1E1B4B,stroke:#6366F1,color:#F8FAFC;
+  classDef data fill:#451A03,stroke:#F59E0B,color:#F8FAFC;
+  classDef error fill:#450A0A,stroke:#EF4444,color:#F8FAFC;
+  classDef output fill:#042F2E,stroke:#14B8A6,color:#F8FAFC;
+  class raw_data data;
+  class clean_val process;
+  class bayes_model process;
+  class shrinkage decision;
+  class pressure_idx data;
+  class dashboard output;

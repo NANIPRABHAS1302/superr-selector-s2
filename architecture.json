@@ -1,0 +1,20 @@
+{
+  "id": "superr-selector-s2",
+  "title": "SupeRR Selector Season 2 — Bayesian Cricket Analytics",
+  "subtitle": "237,170 raw records -> 193,988 validated IPL & T20I deliveries across 819 matches",
+  "nodes": [
+    { "id": "raw_data", "label": "Raw IPL/T20I Ball Data (237k)", "type": "data", "layer": 0, "description": "Ingests 237,170 raw ball-by-ball IPL & Men's T20I delivery records across 883 matches.", "tech": "Python · Pandas", "module": "data_ingest.py" },
+    { "id": "clean_val", "label": "Cleaning & Validation (193,988)", "type": "process", "layer": 1, "description": "Deduplicates, normalizes match phases, and validates 193,988 deliveries across 819 matches.", "tech": "Pandas · NumPy", "module": "validator.py" },
+    { "id": "bayes_model", "label": "Bayesian Pressure Model", "type": "process", "layer": 2, "description": "Computes situational match leverage, required run-rate tension, and wicket pressure states.", "tech": "SciPy · Scikit-learn", "module": "pressure_model.py" },
+    { "id": "shrinkage", "label": "Empirical Bayes Shrinkage", "type": "decision", "layer": 3, "description": "Stabilizes small-sample player metrics toward phase priors for uncertainty-aware ratings.", "tech": "Empirical Bayes", "module": "shrinkage.py" },
+    { "id": "pressure_idx", "label": "Continuous Pressure Index", "type": "data", "layer": 4, "description": "Produces continuous ball-by-ball Pressure Index and clutch reliability scores.", "tech": "NumPy · Stats", "module": "pressure_index.py" },
+    { "id": "dashboard", "label": "Streamlit Ranking Dashboard", "type": "output", "layer": 5, "description": "Interactive Plotly & Streamlit explorer ranking high-leverage batters and bowlers.", "tech": "Streamlit · Plotly", "module": "app.py" }
+  ],
+  "edges": [
+    { "from": "raw_data", "to": "clean_val", "label": "237,170 rows" },
+    { "from": "clean_val", "to": "bayes_model", "label": "193,988 valid" },
+    { "from": "bayes_model", "to": "shrinkage", "label": "priors" },
+    { "from": "shrinkage", "to": "pressure_idx", "label": "posterior" },
+    { "from": "pressure_idx", "to": "dashboard", "label": "rankings" }
+  ]
+}

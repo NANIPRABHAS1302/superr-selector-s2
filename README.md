@@ -268,3 +268,8 @@ Further reading: [docs/RESEARCH_INDEX.md](docs/RESEARCH_INDEX.md) · [docs/resea
 **Pyadhindi Lakshmi Narasimha Reddy**  
 *B.Tech CSE (AI & ML)*  
 GitHub: [https://github.com/NANIPRABHAS1302](https://github.com/NANIPRABHAS1302)
+
+## System Architecture
+
+<p align="center"><img src="docs/architecture.svg" width="100%" alt="Animated architecture"/></p>
+

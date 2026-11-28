@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1305" height="348" viewBox="0 0 1305 348" role="img" aria-label="SupeRR Selector Season 2 — Bayesian Cricket Analytics">
+  <style>
+    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }
+    .title { font: 700 16px 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #f8fafc; }
+    .sub { font: 500 11.5px 'Fira Code', ui-monospace, monospace; fill: #94a3b8; }
+    .nlbl { font: 700 11.5px 'Inter', -apple-system, sans-serif; fill: #f8fafc; text-anchor: middle; }
+    .ntech { font: 500 9.5px 'Fira Code', ui-monospace, monospace; fill: #cbd5e1; text-anchor: middle; }
+    .elbl { font: 500 10px 'Fira Code', ui-monospace, monospace; fill: #94a3b8; text-anchor: middle; }
+    .flow { animation: dash 1.5s linear infinite; }
+    .nshape { animation: glow 4.5s ease-in-out infinite; }
+    @keyframes dash { from { stroke-dashoffset: 28; } to { stroke-dashoffset: 0; } }
+    @keyframes glow { 0%, 100% { filter: drop-shadow(0 0 0px rgba(239,68,68,0)); } 50% { filter: drop-shadow(0 0 8px rgba(239,68,68,0.55)); } }
+    @media (prefers-reduced-motion: reduce) { .flow, .nshape { animation: none; } }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#64748B"/>
+    </marker>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#DC2626"/>
+      <stop offset="50%" stop-color="#EF4444"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1303" height="346" rx="14" class="bg"/>
+  <rect x="1" y="1" width="1303" height="4" rx="2" fill="url(#accentBar)"/>
+  <text x="24" y="32" class="title">SupeRR Selector Season 2 — Bayesian Cricket Analytics</text>
+  <text x="24" y="50" class="sub">237,170 raw records -&gt; 193,988 validated IPL &amp; T20I deliveries across 819 matches</text>
+  
+    <g>
+      <path d="M 195 186 L 250 186" fill="none" stroke="#30363D" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrow)"/>
+      <path id="edge-0" class="flow" d="M 195 186 L 250 186" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="7 7" stroke-linecap="round"/>
+      <circle r="3.6" fill="#38BDF8">
+        <animateMotion dur="2.20s" begin="0.00s" repeatCount="indefinite" path="M 195 186 L 250 186"/>
+      </circle>
+      <text x="222.5" y="178" class="elbl">237,170 rows</text>
+    </g>
+    <g>
+      <path d="M 410 186 L 465 186" fill="none" stroke="#30363D" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrow)"/>
+      <path id="edge-1" class="flow" d="M 410 186 L 465 186" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="7 7" stroke-linecap="round"/>
+      <circle r="3.6" fill="#38BDF8">
+        <animateMotion dur="2.55s" begin="0.25s" repeatCount="indefinite" path="M 410 186 L 465 186"/>
+      </circle>
+      <text x="437.5" y="178" class="elbl">193,988 valid</text>
+    </g>
+    <g>
+      <path d="M 625 186 L 694 186" fill="none" stroke="#30363D" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrow)"/>
+      <path id="edge-2" class="flow" d="M 625 186 L 694 186" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="7 7" stroke-linecap="round"/>
+      <circle r="3.6" fill="#38BDF8">
+        <animateMotion dur="2.90s" begin="0.50s" repeatCount="indefinite" path="M 625 186 L 694 186"/>
+      </circle>
+      <text x="659.5" y="178" class="elbl">priors</text>
+    </g>
+    <g>
+      <path d="M 826 186 L 895 186" fill="none" stroke="#30363D" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrow)"/>
+      <path id="edge-3" class="flow" d="M 826 186 L 895 186" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="7 7" stroke-linecap="round"/>
+      <circle r="3.6" fill="#38BDF8">
+        <animateMotion dur="2.20s" begin="0.75s" repeatCount="indefinite" path="M 826 186 L 895 186"/>
+      </circle>
+      <text x="860.5" y="178" class="elbl">posterior</text>
+    </g>
+    <g>
+      <path d="M 1055 186 L 1110 186" fill="none" stroke="#30363D" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrow)"/>
+      <path id="edge-4" class="flow" d="M 1055 186 L 1110 186" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="7 7" stroke-linecap="round"/>
+      <circle r="3.6" fill="#38BDF8">
+        <animateMotion dur="2.55s" begin="1.00s" repeatCount="indefinite" path="M 1055 186 L 1110 186"/>
+      </circle>
+      <text x="1082.5" y="178" class="elbl">rankings</text>
+    </g>
+  
+    <g>
+      <rect x="35" y="158" width="160" height="56" rx="22" fill="#451A03" stroke="#F59E0B" stroke-width="2" class="nshape" style="animation-delay:0.00s"/>
+      <text x="115" y="180" class="nlbl"><tspan x="115" dy="0">Raw IPL/T20I Ball</tspan><tspan x="115" dy="13">Data (237k)</tspan></text>
+      <text x="115" y="206" class="ntech">Python · Pandas</text>
+    </g>
+    <g>
+      <rect x="250" y="158" width="160" height="56" rx="10" fill="#172554" stroke="#3B82F6" stroke-width="2" class="nshape" style="animation-delay:0.55s"/>
+      <text x="330" y="180" class="nlbl"><tspan x="330" dy="0">Cleaning &amp; Validation</tspan><tspan x="330" dy="13">(193,988)</tspan></text>
+      <text x="330" y="206" class="ntech">Pandas · NumPy</text>
+    </g>
+    <g>
+      <rect x="465" y="158" width="160" height="56" rx="10" fill="#172554" stroke="#3B82F6" stroke-width="2" class="nshape" style="animation-delay:1.10s"/>
+      <text x="545" y="180" class="nlbl"><tspan x="545" dy="0">Bayesian Pressure</tspan><tspan x="545" dy="13">Model</tspan></text>
+      <text x="545" y="206" class="ntech">SciPy · Scikit-learn</text>
+    </g>
+    <g>
+      <polygon points="760,152 826,186 760,220 694,186" fill="#1E1B4B" stroke="#6366F1" stroke-width="2" class="nshape" style="animation-delay:1.65s"/>
+      <text x="760" y="180" class="nlbl"><tspan x="760" dy="0">Empirical</tspan><tspan x="760" dy="13">Bayes</tspan></text>
+      <text x="760" y="206" class="ntech">Empirical Bayes</text>
+    </g>
+    <g>
+      <rect x="895" y="158" width="160" height="56" rx="22" fill="#451A03" stroke="#F59E0B" stroke-width="2" class="nshape" style="animation-delay:2.20s"/>
+      <text x="975" y="180" class="nlbl"><tspan x="975" dy="0">Continuous Pressure</tspan><tspan x="975" dy="13">Index</tspan></text>
+      <text x="975" y="206" class="ntech">NumPy · Stats</text>
+    </g>
+    <g>
+      <rect x="1110" y="158" width="160" height="56" rx="22" fill="#042F2E" stroke="#14B8A6" stroke-width="2" class="nshape" style="animation-delay:2.75s"/>
+      <text x="1190" y="180" class="nlbl"><tspan x="1190" dy="0">Streamlit Ranking</tspan><tspan x="1190" dy="13">Dashboard</tspan></text>
+      <text x="1190" y="206" class="ntech">Streamlit · Plotly</text>
+    </g>
+  <text x="24" y="334" class="sub">Generated from architecture.json · Pure CSS/SMIL SVG (GitHub README compatible)</text>
+</svg>
