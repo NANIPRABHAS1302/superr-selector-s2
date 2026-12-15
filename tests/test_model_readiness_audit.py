@@ -137,20 +137,20 @@ def test_pressure_identity_and_signed_ratio_robustness(pressure_identity, pressu
         assert row["negative_metric_b_players"] > 150  # Must include negative metric B players
 
     # Specific benchmark players from user request
-    p_comp = pressure_comparison.set_index(["role", "player_name"])
+    p_comp = pressure_comparison.set_index(["role", "player_name"]).sort_index()
 
     # 1. Piyush Chawla (Batting: negative metric B)
-    chawla_bat = p_comp.loc[("Batting", "Piyush Chawla")]
+    chawla_bat = p_comp.loc[("Batting", "Piyush Chawla")].squeeze()
     assert chawla_bat["metric_b_per_pressure_unit"] < 0
     assert abs(chawla_bat["ratio_metric_a_to_b"] - chawla_bat["mean_pressure"]) < 0.001
 
     # 2. Wriddhiman Saha (Batting: negative metric B)
-    saha_bat = p_comp.loc[("Batting", "Wriddhiman Saha")]
+    saha_bat = p_comp.loc[("Batting", "Wriddhiman Saha")].squeeze()
     assert saha_bat["metric_b_per_pressure_unit"] < 0
     assert abs(saha_bat["ratio_metric_a_to_b"] - saha_bat["mean_pressure"]) < 0.001
 
     # 3. Virat Kohli (Batting: positive metric B)
-    kohli_bat = p_comp.loc[("Batting", "Virat Kohli")]
+    kohli_bat = p_comp.loc[("Batting", "Virat Kohli")].squeeze()
     assert kohli_bat["metric_b_per_pressure_unit"] > 0
     assert abs(kohli_bat["ratio_metric_a_to_b"] - kohli_bat["mean_pressure"]) < 0.001
 
